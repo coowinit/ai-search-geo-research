@@ -16,7 +16,7 @@
 
 本项目是一个面向长期研究、学习和企业实践的独立专题知识网站。它不是 GEO 排名技巧合集，也不是 AI 平台内部算法的逆向还原，而是通过可视化机制图、证据登记与控制变量实验，研究生成式 AI 如何获取、筛选和引用信息。
 
-**12 个研究章节 · 1 个专题网页 · 2 项交互演示 · 持续研究**
+**18 个研究章节（扩展候选版） · 1 个专题网页 · 2 项交互演示 · 持续研究**
 
 项目从六个真实疑问出发：
 
@@ -105,6 +105,17 @@ flowchart TD
 | | [10 企业 SEO + GEO 实践体系](index.html#practice) | 技术基础、真实问题和第三方证据 |
 | 知识积累 | [11 尚未解决的问题与未来研究](index.html#questions) | 开放命题与验证方向 |
 | | [12 专业术语与参考资料](index.html#references) | 术语、证据与来源 |
+
+### 行业研究扩展（候选版）
+
+- [13 Ahrefs：从搜索排名到内容与品牌证据](index.html#industry-ahrefs)
+- [14 Semrush：主题级竞争与 AI 可见度](index.html#industry-semrush)
+- [15 Google：官方规范与数据能力](index.html#industry-google)
+- [16 用户行为：零点击、多平台与归因](index.html#industry-behavior)
+- [17 现代 SEO 方法体系：从技术基础到业务价值](index.html#industry-method)
+- [18 B2B 实践：研究如何进入运营工作](index.html#industry-action)
+
+[研究底稿与待核验清单](docs/industry-research-2025-2026.md)；原有 v1.0.0 发布与试点版本路线不变。新增章节尚待验收。
 
 ## 05 · 科学研究与数据规范
 
