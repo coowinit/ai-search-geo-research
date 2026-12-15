@@ -2,7 +2,7 @@
 
 **AI Search & Generative Engine Optimization Research**
 
-![Version](https://img.shields.io/badge/Release-v1.0.0-32668a)
+![Version](https://img.shields.io/badge/Version-v1.1.0-32668a)
 ![Architecture](https://img.shields.io/badge/Architecture-HTML%20%2B%20CSS%20%2B%20JS-176c68)
 ![Research](https://img.shields.io/badge/Research-Pilot%20planned-lightgrey)
 
@@ -10,13 +10,13 @@
 >
 > 从搜索可见度走向知识可见度。
 
-[正式发布与下载](https://github.com/coowinit/ai-search-geo-research/releases/tag/v1.0.0) · [研究框架](docs/research-framework.md) · [实验协议](docs/experiment-protocol.md) · [参考资料](docs/references.md) · [更新记录](CHANGELOG.md)
+[正式发布与下载](https://github.com/coowinit/ai-search-geo-research/releases) · [研究框架](docs/research-framework.md) · [实验协议](docs/experiment-protocol.md) · [参考资料](docs/references.md) · [更新记录](CHANGELOG.md)
 
 ## 01 · 项目定位
 
 本项目是一个面向长期研究、学习和企业实践的独立专题知识网站。它不是 GEO 排名技巧合集，也不是 AI 平台内部算法的逆向还原，而是通过可视化机制图、证据登记与控制变量实验，研究生成式 AI 如何获取、筛选和引用信息，并通过行业研究理解现代 SEO 的变化与企业应用。
 
-**18 个研究章节（扩展候选版） · 1 个专题网页 · 2 项交互演示 · 持续研究**
+**18 个研究章节 · 17 幅新增研究与教学图 · 24 项行业证据 · 2 项交互演示 · 持续研究**
 
 项目从六个真实疑问出发：
 
@@ -33,7 +33,7 @@
 
 ### 本地阅读
 
-从 [v1.0.0 Release](https://github.com/coowinit/ai-search-geo-research/releases/tag/v1.0.0) 下载完整 ZIP，解压并打开根目录的 `index.html`。
+从 [Releases](https://github.com/coowinit/ai-search-geo-research/releases) 选择对应版本下载完整 ZIP，解压并打开根目录的 `index.html`。
 
 也可以克隆仓库：
 
@@ -41,8 +41,6 @@
 git clone https://github.com/coowinit/ai-search-geo-research.git
 cd ai-search-geo-research
 ```
-
-如需预览尚未发布的行业研究候选版，克隆后执行 `git switch research/seo-industry-2025-2026`（该分支存在期间）。正式 Release 仍为原有 12 章。
 
 直接使用浏览器打开 `index.html`，无需安装 Node.js、构建工具或数据库。GitHub 文件预览中的 HTML 链接用于定位源码；实际交互请通过浏览器本地打开或部署后访问。
 
@@ -108,7 +106,7 @@ flowchart TD
 | 知识积累 | [11 尚未解决的问题与未来研究](index.html#questions) | 开放命题与验证方向 |
 | | [12 专业术语与参考资料](index.html#references) | 术语、证据与来源 |
 
-### 行业研究扩展（候选版）
+### 行业研究扩展（v1.1.0）
 
 - [13 Ahrefs：从搜索排名到内容与品牌证据](index.html#industry-ahrefs)
 - [14 Semrush：主题级竞争与 AI 可见度](index.html#industry-semrush)
@@ -117,7 +115,7 @@ flowchart TD
 - [17 现代 SEO 方法体系：从技术基础到业务价值](index.html#industry-method)
 - [18 B2B 实践：研究如何进入运营工作](index.html#industry-action)
 
-[研究底稿与待核验清单](docs/industry-research-2025-2026.md)；原有 v1.0.0 发布与试点版本路线不变。新增章节包含 17 幅新增研究与教学图、24 项行业证据登记，沿用原有两项交互演示；尚待浏览器及打印验收。
+[研究底稿与待核验清单](docs/industry-research-2025-2026.md)；本版保留原有 80 次试点协议，新增 17 幅研究与教学图、24 项行业证据登记；完整浏览器回归及打印验收仍待补充。
 
 ## 05 · 科学研究与数据规范
 
@@ -165,6 +163,7 @@ flowchart TD
 - [多模型综合评审](reviews/consolidated-review.md)
 - [RC1 验收记录](reviews/rc1-acceptance.md)
 - [行业研究编辑终审](reviews/industry-editorial-review.md)
+- [v1.1.0 封板验收记录](reviews/v1.1.0-acceptance.md)
 
 ## 07 · 项目结构
 
@@ -187,23 +186,24 @@ ai-search-geo-research/
 └── README.md
 ```
 
-原生 HTML、CSS、JavaScript；连续阅读、分组目录、锚点、阅读进度、移动端抽屉、打印样式，以及引用率与 Jaccard 两项交互演示。保持单页展示架构，不重复维护 PPT 版本。
+原生 HTML、CSS、JavaScript；连续阅读、五组可折叠目录、细滚动条、锚点、阅读进度、移动端抽屉、打印样式，以及引用率与 Jaccard 两项交互演示。保持单页展示架构，不重复维护 PPT 版本。
 
 ## 08 · 版本与长期路线
 
 | 阶段 | 状态 | 目标 |
 | --- | --- | --- |
 | v1.0.0 | 已发布 | 研究知识网站、核心机制图、研究协议与模板 |
-| v1.1.0 | 规划 | 80 次探索性运行及引用稳定性基线 |
-| v1.2.0 | 规划 | 多账号、多地区、多平台及 SERP 重合研究 |
-| v1.3.0 | 规划 | 内容优化的控制变量实验 |
+| v1.1.0 | 本版（发布以 Tag / Release 为准） | 现代 SEO 与 GEO 行业研究扩展 |
+| v1.2.0 | 规划 | 80 次探索性运行及引用稳定性基线 |
+| v1.3.0 | 规划 | 多账号、多地区、多平台及 SERP 重合研究 |
+| v1.4.0 | 规划 | 内容优化的控制变量实验 |
 | v2.0.0 | 远期方向 | 外贸复合建材 B2B 行业实践研究 |
 
 版本规划以实际证据及研究进度为准。查看 [Release](https://github.com/coowinit/ai-search-geo-research/releases) 和 [CHANGELOG](CHANGELOG.md)。
 
 ## 09 · 发布边界与维护
 
-定稿候选版已完成编辑终审及静态结构检查；浏览器、打印、真实 API 与行业试点尚未验收。证据登记以 `docs/references.md` 为唯一权威索引。
+v1.1.0 已完成编辑终审、静态结构检查及用户本地阅读与目录优化确认；完整浏览器回归、打印、真实 API 与行业试点仍待验证。证据登记以 `docs/references.md` 为唯一权威索引。
 
 v1.0.0 发布的是研究知识体系及研究方法，不是已经完成的行业实证结论。RC1 已记录 Chromium 多宽度布局及主要交互检查、A4 打印生成；真实部署、Firefox/Safari、实体设备、打印人工逐页检查及部分参考资料全文审计仍需验证。详见 [验收记录](reviews/rc1-acceptance.md)。
 
