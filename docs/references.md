@@ -31,7 +31,7 @@
 - I02 R [Ahrefs：曝光与点击脱钩](https://ahrefs.com/blog/the-great-decoupling/)：早期研究估计 CTR 相对降幅 34.5%；诊断框架，不证明单站下降原因。
 - I03 R [Ahrefs：品牌可见度](https://ahrefs.com/blog/ai-overview-brand-correlation/)：7.5 万品牌；网页品牌提及与 AI Overview 品牌可见度相关系数 0.664；不证明因果。
 - I04 R [Ahrefs：AI 流量与注册](https://ahrefs.com/blog/ai-search-traffic-conversions-ahrefs/)：Ahrefs 自站案例，访问者占比 0.5%，注册占比 12.1%；不外推制造业。
-- I05 R [Ahrefs：llms.txt](https://ahrefs.com/blog/llmstxt-study/)：13.7 万域名日志研究；标题所述 97% 针对 llms.txt 文件；不等于证明文件永远无效。
+- I05 R [Ahrefs：llms.txt](https://ahrefs.com/blog/llmstxt-study/)：13.7 万域名日志研究；标题所述 97% 针对已存在且在一个月内无请求的 llms.txt 文件；不等于证明文件永远无效。
 - I06 R [Ahrefs：信息增量](https://ahrefs.com/blog/information-gain/)：内容实践指导；不是已证明的独立排名因子。
 - I07 R [Semrush：制造业搜索](https://www.semrush.com/blog/manufacturing-seo-ai-search/)：2026 年 1–7 月美国样本，458 个关键词；AI 摘要覆盖按搜索量加权，三个数据集分别分析。
 - I08 F [Semrush：主题分析](https://www.semrush.com/blog/measure-seo-ai-visibility-by-topic/)：2026-11-23 产品介绍；同一主题聚合关键词与提示词，覆盖取决于工具数据库。
@@ -43,3 +43,18 @@
 - I14 R [Search Engine Land：Similarweb 报道](https://searchengineland.com/us-searches-end-without-click-2026-report-504258)：2026-12-14 二手报道；美国搜索约 65% 未外链点击；AI 影响访问中 63.2% 归于搜索、7.7% 直接归于 AI；原始方法待核。
 - I15 F [Google：文档更新](https://developers.google.com/search/updates)：官方更新记录；FAQ 富媒体结果停止展示不等于 FAQ 内容失去价值。
 - I16 R [Ahrefs：AI Overview 优化研究](https://ahrefs.com/blog/how-to-rank-in-ai-overviews/)：分析及实践建议；不能推出某个操作必然获得引用。
+
+## 第二阶段复核增补 · 2026-12-15
+
+- I01 方法复核：各 15 万关键词，比较 2023/2025 年 12 月桌面 GSC CTR；反事实估算不是随机因果试验。
+- I03 方法复核：Spearman 秩相关，DR > 40、代理品牌词月量 ≥800，排除约 26% 零提及品牌后的分析；限制外推。
+- I05 口径更正：97% 为已存在文件在一个月内无请求，不是所有域名。
+- I07 方法复核：关键词、clickstream、AI 数据为三套独立样本。
+- I11 官方公告复核：无 rows 的语义、平台资源 ID、可用搜索类型及历史边界；尚无项目实测。
+- I17 R [查询扇出研究](https://ahrefs.com/blog/query-fan-out-chatgpt/)：2026-10-12，6660 万响应与 1500 万扩展查询；14.4% 指含扇出查询，作者已更正原先联网率表述。
+- I18 R [内容衰退](https://ahrefs.com/blog/content-decay/)：实践指导，非更新收益保证。
+- I19 R [外链与排名](https://ahrefs.com/blog/links-matter-less-but-still-matter/)：百万 SERP 观察研究，相关性不证明因果。
+- I20 R [跨平台品牌相关性](https://ahrefs.com/blog/ai-brand-visibility-correlations/)：不同平台的相关性有差异，不宜混用。
+- I21 R [技术 AEO](https://ahrefs.com/aeo/technical-aeo)：实践指导，不证明任何爬虫或结构化数据配置必然获引。
+
+I14 仍为媒体二手来源；其余未完成全文方法复核的项目维持待核验状态。
