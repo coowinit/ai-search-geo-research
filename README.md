@@ -1,4 +1,4 @@
-# AI 搜索机制与 GEO 深度研究
+# AI 搜索机制、SEO 与 GEO 深度研究
 
 **AI Search & Generative Engine Optimization Research**
 
@@ -117,7 +117,7 @@ flowchart TD
 - [17 现代 SEO 方法体系：从技术基础到业务价值](index.html#industry-method)
 - [18 B2B 实践：研究如何进入运营工作](index.html#industry-action)
 
-[研究底稿与待核验清单](docs/industry-research-2025-2026.md)；原有 v1.0.0 发布与试点版本路线不变。新增章节包含 15 幅原创数据与机制图、24 项行业证据登记，沿用原有两项交互演示；尚待浏览器及打印验收。
+[研究底稿与待核验清单](docs/industry-research-2025-2026.md)；原有 v1.0.0 发布与试点版本路线不变。新增章节包含 17 幅新增研究与教学图、24 项行业证据登记，沿用原有两项交互演示；尚待浏览器及打印验收。
 
 ## 05 · 科学研究与数据规范
 
@@ -203,7 +203,7 @@ ai-search-geo-research/
 
 ## 09 · 发布边界与维护
 
-扩展候选版已完成编辑终审及静态结构检查；浏览器、打印、真实 API 与行业试点尚未验收。证据登记以 `docs/references.md` 为唯一权威索引。
+定稿候选版已完成编辑终审及静态结构检查；浏览器、打印、真实 API 与行业试点尚未验收。证据登记以 `docs/references.md` 为唯一权威索引。
 
 v1.0.0 发布的是研究知识体系及研究方法，不是已经完成的行业实证结论。RC1 已记录 Chromium 多宽度布局及主要交互检查、A4 打印生成；真实部署、Firefox/Safari、实体设备、打印人工逐页检查及部分参考资料全文审计仍需验证。详见 [验收记录](reviews/rc1-acceptance.md)。
 
