@@ -31,7 +31,7 @@
 - I02 R [Ahrefs：曝光与点击脱钩](https://ahrefs.com/blog/the-great-decoupling/)：早期研究估计 CTR 相对降幅 34.5%；诊断框架，不证明单站下降原因。
 - I03 R [Ahrefs：品牌可见度](https://ahrefs.com/blog/ai-overview-brand-correlation/)：7.5 万品牌；网页品牌提及与 AI Overview 品牌可见度相关系数 0.664；不证明因果。
 - I04 R [Ahrefs：AI 流量与注册](https://ahrefs.com/blog/ai-search-traffic-conversions-ahrefs/)：Ahrefs 自站案例，访问者占比 0.5%，注册占比 12.1%；不外推制造业。
-- I05 R [Ahrefs：llms.txt](https://ahrefs.com/blog/llmstxt-study/)：13.7 万域名日志研究；标题所述 97% 针对已存在且在一个月内无请求的 llms.txt 文件；不等于证明文件永远无效。
+- I05 R [Ahrefs：llms.txt](https://ahrefs.com/blog/llmstxt-study/)：13.7 万域名日志研究；已存在的 llms.txt 文件中，97% 在一个月内无请求；不等于证明文件永远无效。
 - I06 R [Ahrefs：信息增量](https://ahrefs.com/blog/information-gain/)：内容实践指导；不是已证明的独立排名因子。
 - I07 R [Semrush：制造业搜索](https://www.semrush.com/blog/manufacturing-seo-ai-search/)：2026 年 1–7 月美国样本，458 个关键词；AI 摘要覆盖按搜索量加权，三个数据集分别分析。
 - I08 F [Semrush：主题分析](https://www.semrush.com/blog/measure-seo-ai-visibility-by-topic/)：2026-11-23 产品介绍；同一主题聚合关键词与提示词，覆盖取决于工具数据库。
@@ -58,3 +58,14 @@
 - I21 R [技术 AEO](https://ahrefs.com/aeo/technical-aeo)：实践指导，不证明任何爬虫或结构化数据配置必然获引。
 
 I14 仍为媒体二手来源；其余未完成全文方法复核的项目维持待核验状态。
+
+## 第四阶段复核增补 · 2026-12-15
+
+- I22 R [AI Overview 引用与 Top 10](https://ahrefs.com/blog/ai-overview-citations-top-10/)：2026 年更新研究，约 38% 引用来自原查询前十名；解析方法发生变化，不与早期研究直接构成严格时间序列，不反推检索机制。
+- I23 R [AI 引荐访问的页面类型](https://ahrefs.com/blog/ai-search-traffic-by-page-type-ahrefs/)：Ahrefs 自站约 80% 的 AI 引荐访问进入首页、产品页与免费工具；不外推其他行业。
+- I24 R [搜索需求生命周期](https://ahrefs.com/blog/search-demand-lifecycle/)：研究及方法指导，结合趋势与业务价值选题。
+- I07 复核：458 词样本中按搜索量加权的摘要覆盖由 2026 年 1 月 38% 增至 7 月 57%。
+- I19 复核：外链数量相关系数 0.248，因查询类型而变化，不是排名权重。
+- I10/I11 复核官方公告：Google 自身生成式搜索数据；当前仓库仍未执行授权 API 测试。
+
+维护规则：本文件是研究证据的权威登记位置。新增或修订条目时记录原文链接、发布日期或更新时间、观测周期、样本及分母、方法、适用边界、核验状态；正文图表引用 ID，底稿链接此处，不再复制整份登记。旧条目未在本轮逐项重审全文；I14 保持二手来源状态。
