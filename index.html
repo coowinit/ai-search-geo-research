@@ -1,0 +1,2466 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   AI 搜索机制与 GEO 深度研究
+  </title>
+  <link href="assets/css/style.css" rel="stylesheet"/>
+  <script defer="" src="assets/js/main.js">
+  </script>
+  <meta content="研究 AI 搜索、账号知识边界、网页检索和引用机制，以及 SEO 与 GEO 的关系。" name="description"/>
+ </head>
+ <body>
+  <a class="skip" href="#main">
+   跳到正文
+  </a>
+  <header>
+   <div class="bar">
+    <a class="brand" href="#top">
+     AI SEARCH
+     <span>
+      / GEO
+     </span>
+    </a>
+    <span class="version">
+     研究专题 · 正式版
+    </span>
+    <button aria-controls="toc" aria-expanded="false" id="menu">
+     目录
+    </button>
+    <a class="desktop" href="#references">
+     参考资料
+    </a>
+   </div>
+   <div aria-hidden="true" id="progress">
+   </div>
+  </header>
+  <div class="layout" id="top">
+   <nav aria-label="研究目录" id="toc">
+    <div class="nav-title">
+     研究目录
+     <button aria-label="关闭目录" id="close">
+      ×
+     </button>
+    </div>
+    <div class="nav-group">
+     基础认识
+    </div>
+    <a href="#overview">
+     <span>
+      01
+     </span>
+     一分钟读懂 AI 搜索
+    </a>
+    <a href="#accounts">
+     <span>
+      02
+     </span>
+     AI 模型、智能与账号差异
+    </a>
+    <a href="#knowledge">
+     <span>
+      03
+     </span>
+     全球独立账号与知识传播
+    </a>
+    <div class="nav-group">
+     核心技术机制
+    </div>
+    <a href="#search">
+     <span>
+      04
+     </span>
+     传统搜索与生成式 AI 搜索
+    </a>
+    <a href="#sources">
+     <span>
+      05
+     </span>
+     AI 引用的网页究竟来自哪里？
+    </a>
+    <a href="#platforms">
+     <span>
+      06
+     </span>
+     主流 AI 平台检索机制对比
+    </a>
+    <a href="#variation">
+     <span>
+      07
+     </span>
+     相同问题为何产生不同引用？
+    </a>
+    <div class="nav-group">
+     研究与企业实践
+    </div>
+    <a href="#seo-geo">
+     <span>
+      08
+     </span>
+     传统 SEO 与 GEO 的关系
+    </a>
+    <a href="#experiments">
+     <span>
+      09
+     </span>
+     如何科学地研究 AI 搜索？
+    </a>
+    <a href="#practice">
+     <span>
+      10
+     </span>
+     企业 SEO + GEO 实践体系
+    </a>
+    <div class="nav-group">
+     长期知识积累
+    </div>
+    <a href="#questions">
+     <span>
+      11
+     </span>
+     尚未解决的问题与未来研究
+    </a>
+    <a href="#references">
+     <span>
+      12
+     </span>
+     专业术语与参考资料
+    </a>
+    <p class="small">
+     Foundation v0.2 · 持续研究
+    </p>
+   </nav>
+   <button aria-label="关闭目录" hidden="" id="overlay" tabindex="-1">
+   </button>
+   <main id="main" tabindex="-1">
+    <div class="hero">
+     <div class="eyebrow">
+      独立研究专题 / 2026.12
+     </div>
+     <h1>
+      AI 搜索机制
+      <br/>
+      与 GEO 深度研究
+     </h1>
+     <p>
+      AI 引用的网页究竟来自哪里？从模型智能、全球知识传播，到信息检索、网页引用与品牌可见度。
+     </p>
+     <div class="hero-line">
+      <span>
+       知识
+      </span>
+      <b>
+       →
+      </b>
+      <span>
+       检索
+      </span>
+      <b>
+       →
+      </b>
+      <span>
+       引用
+      </span>
+      <b>
+       →
+      </b>
+      <span>
+       价值
+      </span>
+     </div>
+     <a class="start" href="#overview">
+      开始阅读 ↓
+     </a>
+     <div class="hero-meta">
+      <span>
+       12 个研究章节
+      </span>
+      <span>
+       机制图与实验方法
+      </span>
+      <span>
+       研究状态：尚无行业实测
+      </span>
+      <span>
+       v1.0.0 · 2026-12-15
+      </span>
+     </div>
+    </div>
+    <section class="chapter" id="overview">
+     <div class="eyebrow">
+      第 01 章 / 12
+     </div>
+     <h2>
+      一分钟读懂 AI 搜索
+     </h2>
+     <p class="lead">
+      从一个真实疑问出发：为什么不同的人问同一句话，却看到不同的网页引用？
+     </p>
+     <div class="cards">
+      <div class="tile">
+       <h3>
+        01 · AI 不一定联网
+       </h3>
+       <p>
+        它可以依据模型知识、当前对话或用户提供的资料回答。
+       </p>
+      </div>
+      <div class="tile">
+       <h3>
+        02 · 检索不等于引用
+       </h3>
+       <p>
+        网页进入候选集，不代表最终展示链接。
+       </p>
+      </div>
+      <div class="tile">
+       <h3>
+        03 · 问题不等于搜索词
+       </h3>
+       <p>
+        自然语言问题可能被改写或拆成多个查询。
+       </p>
+      </div>
+      <div class="tile">
+       <h3>
+        04 · 相同问题可能不同答案
+       </h3>
+       <p>
+        上下文、检索时点与生成过程均可能造成差异。
+       </p>
+      </div>
+      <div class="tile">
+       <h3>
+        05 · 平台机制不完全相同
+       </h3>
+       <p>
+        Google 的 AI 搜索与 ChatGPT 等独立产品不能混为一谈。
+       </p>
+      </div>
+      <div class="tile">
+       <h3>
+        06 · GEO 需要重复测量
+       </h3>
+       <p>
+        单次结果是案例，不是稳定的曝光概率。
+       </p>
+      </div>
+     </div>
+     <aside class="note">
+      研究纪律：
+      <b>
+       F 已知事实
+      </b>
+      （限定产品） ·
+      <b>
+       R 研究发现
+      </b>
+      （限定样本） ·
+      <b>
+       H 研究假设
+      </b>
+      ·
+      <b>
+       U 未公开或无法确认
+      </b>
+      ·
+      <b>
+       D 研究定义
+      </b>
+      。本项目尚无行业实测数据。
+     </aside>
+    </section>
+    <section class="chapter" id="accounts">
+     <div class="eyebrow">
+      第 02 章 / 12
+     </div>
+     <h2>
+      AI 模型、智能与账号差异
+     </h2>
+     <p class="lead">
+      同一个模型，不同账号是否具有不同的智力？
+     </p>
+     <p>
+      若基础权重、推理配置、输入、工具与上下文都固定，账号使用时间本身不是基础能力的衡量指标。真实产品中的同名模型并不保证隐藏配置完全一致。
+     </p>
+     <div class="cards">
+      <div class="tile">
+       <h3>
+        基础模型
+       </h3>
+       <p>
+        训练形成的语言、知识与推理能力。
+       </p>
+      </div>
+      <div class="tile">
+       <h3>
+        账号上下文
+       </h3>
+       <p>
+        相关记忆、偏好、指令与历史资料。
+       </p>
+      </div>
+      <div class="tile">
+       <h3>
+        运行环境
+       </h3>
+       <p>
+        可用工具、检索结果、时间及不可见的服务端配置。
+       </p>
+      </div>
+     </div>
+     <div aria-label="研究对照表 1（可横向滚动）" class="table-wrap" role="region" tabindex="0">
+      <table>
+       <thead>
+        <tr>
+         <th scope="col">
+          常见误解
+         </th>
+         <th scope="col">
+          更准确的理解
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <td>
+          养号可以提高智商
+         </td>
+         <td>
+          长期积累的相关上下文可能提高针对性，不等于模型权重升级。
+         </td>
+        </tr>
+        <tr>
+         <td>
+          回答不同证明模型不同
+         </td>
+         <td>
+          仅凭输出无法判定模型、路由或知识库。
+         </td>
+        </tr>
+        <tr>
+         <td>
+          关掉记忆就完全一致
+         </td>
+         <td>
+          还需控制指令、会话、工具、时间等可见条件。
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <aside class="note">
+      D / H：固定基础模型是研究前提，不是对所有真实请求的后端保证。
+     </aside>
+     <h3>
+      三类知识如何共同参与回答？
+     </h3>
+     <figure class="diagram">
+      <div class="triple knowledge-input">
+       <div class="lane">
+        <span class="kicker">
+         01
+        </span>
+        <h3>
+         模型知识
+        </h3>
+        <p>
+         训练形成的参数化知识与推理能力。
+        </p>
+        <small>
+         不是账号专属知识库
+        </small>
+       </div>
+       <div class="lane">
+        <span class="kicker">
+         02
+        </span>
+        <h3>
+         个人上下文
+        </h3>
+        <p>
+         当前聊天、相关记忆、指令与授权资料。
+        </p>
+        <small>
+         随账号与会话改变
+        </small>
+       </div>
+       <div class="lane">
+        <span class="kicker">
+         03
+        </span>
+        <h3>
+         外部检索
+        </h3>
+        <p>
+         公开网页、搜索结果及授权工具数据。
+        </p>
+        <small>
+         随请求与访问条件改变
+        </small>
+       </div>
+      </div>
+      <div aria-hidden="true" class="arrow">
+       ↓
+      </div>
+      <div class="node">
+       <b>
+        综合理解、推理与生成
+       </b>
+       <small>
+        实际请求未必使用全部来源
+       </small>
+      </div>
+      <figcaption>
+       概念图：个人上下文不等同基础模型权重，外部检索不等同训练。
+      </figcaption>
+     </figure>
+     <p>
+      例如，两个独立账号使用同一模型设计 WordPress 插件。一个提供了完整的架构规范，另一个没有提供，即使基础能力相同，前者也可能给出更贴合项目的方案。反过来，过期记忆也可能降低答案质量。
+     </p>
+    </section>
+    <section class="chapter" id="knowledge">
+     <div class="eyebrow">
+      第 03 章 / 12
+     </div>
+     <h2>
+      全球独立账号与知识传播
+     </h2>
+     <p class="lead">
+      私人对话隔离，并不等于公共互联网检索池隔离。
+     </p>
+     <div class="diagram">
+      <div class="node strong">
+       共同基础模型 · 公共互联网信息
+      </div>
+      <div class="arrow">
+       ↓
+      </div>
+      <div class="triple">
+       <div class="lane">
+        <h3>
+         独立账号 A
+        </h3>
+        <div class="node">
+         私人聊天与记忆
+        </div>
+        <p class="small">
+         默认不向其他独立账号开放
+        </p>
+       </div>
+       <div class="lane">
+        <h3>
+         独立账号 B
+        </h3>
+        <div class="node">
+         私人聊天与记忆
+        </div>
+        <p class="small">
+         默认不向其他独立账号开放
+        </p>
+       </div>
+       <div class="lane">
+        <h3>
+         独立账号 C
+        </h3>
+        <div class="node">
+         私人聊天与记忆
+        </div>
+        <p class="small">
+         默认不向其他独立账号开放
+        </p>
+       </div>
+      </div>
+      <div class="diagram-caption">
+       概念图：共享基础能力，不代表共享私人聊天。
+      </div>
+     </div>
+     <div aria-label="研究对照表 2（可横向滚动）" class="table-wrap" role="region" tabindex="0">
+      <table>
+       <thead>
+        <tr>
+         <th scope="col">
+          传播方式
+         </th>
+         <th scope="col">
+          其他独立账号能否使用
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <td>
+          私人聊天
+         </td>
+         <td>
+          默认不会成为其他账号的实时知识来源。
+         </td>
+        </tr>
+        <tr>
+         <td>
+          公开 GitHub / 网站
+         </td>
+         <td>
+          可能通过网页检索获得，非必然。
+         </td>
+        </tr>
+        <tr>
+         <td>
+          授权共享资料
+         </td>
+         <td>
+          仅在授权范围内使用。
+         </td>
+        </tr>
+        <tr>
+         <td>
+          后续模型训练
+         </td>
+         <td>
+          符合政策及设置的数据可能用于改进；单条内容是否入训未知。
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <p>
+      个人与商业产品的数据使用政策不同；不要将客户隐私或未授权的商业资料上传用于共享研究。
+      <span class="refs">
+       <a href="#s05" title="查看证据登记">
+        [S05]
+       </a>
+       <a href="#s11" title="查看证据登记">
+        [S11]
+       </a>
+      </span>
+     </p>
+     <h3>
+      新知识怎样走向其他独立用户？
+     </h3>
+     <figure class="diagram">
+      <div class="node">
+       <b>
+        私人对话中的新成果
+       </b>
+       <small>
+        默认不会自动流入其他账号
+       </small>
+      </div>
+      <div aria-hidden="true" class="arrow">
+       ↓
+      </div>
+      <div class="duo">
+       <div class="lane">
+        <div class="node">
+         <b>
+          主动公开发布
+         </b>
+         <small>
+          网站 / GitHub / 论文
+         </small>
+        </div>
+        <div aria-hidden="true" class="arrow">
+         ↓
+        </div>
+        <div class="node">
+         <b>
+          公开互联网
+         </b>
+         <small>
+          可能被检索
+         </small>
+        </div>
+        <div aria-hidden="true" class="arrow">
+         ↓
+        </div>
+        <div class="node">
+         <b>
+          其他用户的外部证据
+         </b>
+        </div>
+       </div>
+       <div class="lane">
+        <div class="node">
+         <b>
+          符合政策及设置的数据
+         </b>
+         <small>
+          是否实际入选未知
+         </small>
+        </div>
+        <div aria-hidden="true" class="arrow">
+         ↓
+        </div>
+        <div class="node">
+         <b>
+          后续训练与模型改进
+         </b>
+        </div>
+        <div aria-hidden="true" class="arrow">
+         ↓
+        </div>
+        <div class="node">
+         <b>
+          后续模型能力
+         </b>
+         <small>
+          不保证复现某条私人问答
+         </small>
+        </div>
+       </div>
+      </div>
+      <figcaption>
+       两条不同传播路径。授权共享另属权限机制；训练不是实时跨账号问答同步。
+      </figcaption>
+     </figure>
+    </section>
+    <section class="chapter" id="search">
+     <div class="eyebrow">
+      第 04 章 / 12
+     </div>
+     <h2>
+      传统搜索与生成式 AI 搜索
+     </h2>
+     <p class="lead">
+      同样是寻找信息，典型输出方式与用户参与方式不同。
+     </p>
+     <p>
+      传统搜索像图书馆索引台；生成式搜索更像研究助理，根据问题找资料、组织答案并展示部分来源。两者都可能使用复杂检索技术，传统搜索也可以展示 AI 摘要。
+     </p>
+     <figure class="diagram core-diagram">
+      <div class="duo">
+       <div class="lane">
+        <h3>
+         传统搜索引擎
+        </h3>
+        <p class="lane-sub">
+         典型链接列表模式
+        </p>
+        <div class="node">
+         <b>
+          输入关键词
+         </b>
+         <small>
+          composite decking supplier
+         </small>
+        </div>
+        <div aria-hidden="true" class="arrow">
+         ↓
+        </div>
+        <div class="node">
+         <b>
+          自有网页索引
+         </b>
+         <small>
+          Google / Bing / 百度各自的索引
+         </small>
+        </div>
+        <div aria-hidden="true" class="arrow">
+         ↓
+        </div>
+        <div class="node">
+         <b>
+          检索与排名
+         </b>
+         <small>
+          相关性、质量及其他排序信号
+         </small>
+        </div>
+        <div aria-hidden="true" class="arrow">
+         ↓
+        </div>
+        <div class="serp">
+         <div>
+          <span>
+           1.
+          </span>
+          <small>
+           site-a.example
+          </small>
+          <b>
+           Composite Decking Suppliers
+          </b>
+          <i>
+          </i>
+          <i>
+          </i>
+         </div>
+         <div>
+          <span>
+           2.
+          </span>
+          <small>
+           site-b.example
+          </small>
+          <b>
+           Decking Manufacturers
+          </b>
+          <i>
+          </i>
+          <i>
+          </i>
+         </div>
+         <div>
+          <span>
+           3.
+          </span>
+          <small>
+           site-c.example
+          </small>
+          <b>
+           Product Catalogue
+          </b>
+          <i>
+          </i>
+          <i>
+          </i>
+         </div>
+         <div>
+          <span>
+           4.
+          </span>
+          <small>
+           site-d.example
+          </small>
+          <b>
+           Decking Buying Guide
+          </b>
+          <i>
+          </i>
+          <i>
+          </i>
+         </div>
+        </div>
+        <div aria-hidden="true" class="arrow">
+         ↓
+        </div>
+        <div class="node">
+         <b>
+          用户阅读、比较和判断
+         </b>
+        </div>
+        <p class="small lane-explain">排名是搜索系统的输出，而最终采用哪条信息仍由用户判断。网页是否被点击、阅读或采信，需要另行观察。</p>
+        <div class="lane-summary">
+         <small>
+          用户获得什么？
+         </small>
+         <b>
+          经过排序的网页链接
+         </b>
+         <small>
+          企业关注什么？
+         </small>
+         <b>
+          排名、展现、点击
+         </b>
+        </div>
+       </div>
+       <div class="lane ai">
+        <h3>
+         生成式 AI 搜索
+        </h3>
+        <p class="lane-sub">
+         典型综合答案模式
+        </p>
+        <div class="node">
+         <b>
+          自然语言问题
+         </b>
+         <small>
+          Who is the best composite decking supplier?
+         </small>
+        </div>
+        <div aria-hidden="true" class="arrow">
+         ↓
+        </div>
+        <div class="decision">
+         <b>
+          是否需要外部检索？
+         </b>
+         <div class="branch">
+          <div class="node">
+           否 → 依据已有信息回答
+          </div>
+          <div class="node">
+           是 → 查询改写与扩展 ↓
+          </div>
+         </div>
+         <small>
+          下方仅展示检索分支
+         </small>
+        </div>
+        <div aria-hidden="true" class="arrow">
+         ↓
+        </div>
+        <div class="sourcebox">
+         <b>
+          信息来源层
+         </b>
+         <div>
+          第三方搜索服务
+         </div>
+         <div>
+          可用索引与缓存（限定配置）
+         </div>
+         <div>
+          合作伙伴资料
+         </div>
+         <small>
+          具体调用条件、比例和权重未公开
+         </small>
+        </div>
+        <div aria-hidden="true" class="arrow">
+         ↓
+        </div>
+        <div class="node">
+         <b>
+          候选网页
+         </b>
+         <div class="chips">
+          <span>
+           网页 A
+          </span>
+          <span>
+           网页 D
+          </span>
+          <span>
+           网页 F
+          </span>
+          <span>
+           网页 B
+          </span>
+          <span>
+           网页 H
+          </span>
+          <span>
+           网页 C
+          </span>
+         </div>
+        </div>
+        <div aria-hidden="true" class="arrow">
+         ↓
+        </div>
+        <div class="node">
+         <b>
+          证据筛选与综合
+         </b>
+         <small>
+          可能追加检索或实时读取 ↺
+         </small>
+        </div>
+        <div aria-hidden="true" class="arrow">
+         ↓
+        </div>
+        <div class="answer-mock">
+         <b>
+          生成式答案
+         </b>
+         <p>
+          选择供应商时，应比较产品性能、供货能力及售后支持。
+         </p>
+         <small>
+          引用来源（示意）
+         </small>
+         <div class="chips">
+          <span>
+           A
+          </span>
+          <span>
+           D
+          </span>
+          <span>
+           F
+          </span>
+         </div>
+        </div>
+        <div class="lane-summary">
+         <small>
+          用户获得什么？
+         </small>
+         <b>
+          综合答案及部分信息来源
+         </b>
+         <small>
+          企业关注什么？
+         </small>
+         <b>
+          引用、提及、推荐
+         </b>
+        </div>
+       </div>
+      </div>
+      <figcaption>
+       图 1 · 概念模型，虚构网页与答案示意。传统搜索也可包含 AI 摘要；流程不代表厂商完整内部管线。
+       <a href="#s01">
+        [S01]
+       </a>
+       <a href="#s03">
+        [S03]
+       </a>
+       <a href="#s06">
+        [S06]
+       </a>
+      </figcaption>
+     </figure>
+     <aside class="note">
+      关键区别：链接列表主要让用户自行选择信息；生成式搜索增加了答案综合与可见引用的选择过程。
+     </aside>
+     <h3>
+      为什么同一个关键词不再对应固定链接列表？
+     </h3>
+     <p>
+      传统搜索也会进行查询理解、个性化和地域排序；生成式搜索在此基础上还可能改写问题、补充检索、选择证据并生成综合答案。因此，可见引用是多个环节共同作用的结果，而非传统排名的简单复制。
+     </p>
+    </section>
+    <section class="chapter" id="sources">
+     <div class="eyebrow">
+      第 05 章 / 12
+     </div>
+     <h2>
+      AI 引用的网页究竟来自哪里？
+     </h2>
+     <p class="lead">
+      Google 排名不是 ChatGPT 引用的唯一依据。
+     </p>
+     <div class="cards">
+      <div class="tile">
+       <h3>
+        第三方搜索服务 · F
+       </h3>
+       <p>
+        ChatGPT 可将改写后的查询发送给搜索合作伙伴。Bing 在部分产品场景中有官方说明。
+        <span class="refs">
+         <a href="#s01" title="查看证据登记">
+          [S01]
+         </a>
+         <a href="#s04" title="查看证据登记">
+          [S04]
+         </a>
+        </span>
+       </p>
+      </div>
+      <div class="tile">
+       <h3>
+        索引与缓存 · F / U
+       </h3>
+       <p>
+        OpenAI 官方确认符合条件的工作区可使用已索引和缓存的内容；不能据此断言所有消费端请求都这样运行。
+        <span class="refs">
+         <a href="#s03" title="查看证据登记">
+          [S03]
+         </a>
+        </span>
+       </p>
+      </div>
+      <div class="tile">
+       <h3>
+        合作资料与实时读取
+       </h3>
+       <p>
+        合作数据与按需访问页面是不同能力，不应把实时读取误认为另一个索引。具体调用管线未知。
+       </p>
+      </div>
+     </div>
+     <div class="flow">
+      <div class="node">
+       公开网页 → 抓取与索引（离线或持续更新）
+      </div>
+      <span aria-hidden="true" class="arrow">
+       ↓
+      </span>
+      <div class="node">
+       查询时检索 → 可用候选结果
+      </div>
+      <span aria-hidden="true" class="arrow">
+       ↓
+      </span>
+      <div class="node">
+       可选实时读取 → 证据综合 → 可见引用
+      </div>
+     </div>
+     <aside class="note">
+      U：自有索引规模、来源配比、完整候选集、融合排序权重。引用 URL 与 Google 或 Bing 排名重合，并不能证明该 URL 来自对应引擎。
+     </aside>
+     <h3>
+      排名是外部参照，不是来源证明
+     </h3>
+     <figure class="diagram venn">
+      <svg aria-label="Google、Bing 与 ChatGPT 引用的集合重合示意" role="img" viewbox="0 0 400 290">
+       <circle cx="137" cy="105" fill="#32668a" fill-opacity=".13" r="96" stroke="#32668a">
+       </circle>
+       <circle cx="263" cy="105" fill="#b18a48" fill-opacity=".13" r="96" stroke="#b18a48">
+       </circle>
+       <circle cx="200" cy="179" fill="#176c68" fill-opacity=".13" r="96" stroke="#176c68">
+       </circle>
+       <g fill="#193548" font-size="13" text-anchor="middle">
+        <text x="105" y="62">
+         Google Top K
+        </text>
+        <text x="294" y="62">
+         Bing Top K
+        </text>
+        <text x="200" y="93">
+         共同排名
+        </text>
+        <text x="200" y="143">
+         三者重合
+        </text>
+        <text x="117" y="172">
+         Google 重合
+        </text>
+        <text x="283" y="172">
+         Bing 重合
+        </text>
+        <text x="200" y="232">
+         未进入所测 Top K
+        </text>
+        <text font-weight="bold" x="200" y="255">
+         ChatGPT 引用
+        </text>
+       </g>
+      </svg>
+      <figcaption>
+       集合示意，面积不代表实测比例。Top K 是指定查询、地区和时间下前 K 条自然结果。
+      </figcaption>
+     </figure>
+     <p>
+      例如，一个页面在原始问题的 Google 前十名之外，可能在某个改写查询中排名靠前，也可能由其他来源发现。反之，排名第一的页面可能没有支持答案中的具体主张。仅凭最终 URL 无法识别真实检索供应商。
+     </p>
+     <h3>
+      搜索索引与实时读取的区别
+     </h3>
+     <p>
+      索引可帮助发现候选资料；实时读取可能获取页面当前内容。两者不是同一事件，也不保证系统读取全文。爬虫日志只能证明某次访问，无法单独证明该访问参与了某次回答。
+     </p>
+     <aside class="research-case">
+      <div class="eyebrow">
+       R · 公开研究案例 / 2026-12-12
+      </div>
+      <h3>
+       外部搜索结果能解释多少 ChatGPT 引用？
+      </h3>
+      <div class="research-number">
+       约 25%
+      </div>
+      <div aria-label="约四分之一覆盖，约四分之三未覆盖" class="research-bar" role="img">
+       <span>
+       </span>
+      </div>
+      <p>
+       Jiang 等人的观测研究比较 GPT-5.2 至 GPT-5.5 的四种配置。Google Search 与 OpenAI Responses API 作为外部参照，即使结合也只能找回约四分之一的 ChatGPT Web 实际引用 URL。
+       <a href="#s08">
+        [S08]
+       </a>
+      </p>
+      <p class="small">
+       这是论文摘要报告的特定样本结果，不是 Google 单独的贡献比例、自有索引占比或所有 ChatGPT 请求的普遍规律。arXiv v2，作者标注已被 WSDM 2027 接收；本轮核对摘要，未全文审计。
+      </p>
+     </aside>
+    </section>
+    <section class="chapter" id="platforms">
+     <div class="eyebrow">
+      第 06 章 / 12
+     </div>
+     <h2>
+      主流 AI 平台检索机制对比
+     </h2>
+     <p class="lead">
+      按产品划分，而不是把公司旗下的全部 AI 功能视作同一系统。
+     </p>
+     <div aria-label="研究对照表 3（可横向滚动）" class="table-wrap" role="region" tabindex="0">
+      <table>
+       <thead>
+        <tr>
+         <th scope="col">
+          产品
+         </th>
+         <th scope="col">
+          可确认的能力 / 证据边界
+         </th>
+         <th scope="col">
+          仍需核查
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <td>
+          ChatGPT Search
+         </td>
+         <td>
+          第三方搜索；特定工作区索引缓存
+          <span class="refs">
+           <a href="#s01" title="查看证据登记">
+            [S01]
+           </a>
+           <a href="#s03" title="查看证据登记">
+            [S03]
+           </a>
+           <a href="#s04" title="查看证据登记">
+            [S04]
+           </a>
+          </span>
+         </td>
+         <td>
+          消费端来源比例
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Google AI Overviews / AI Mode
+         </td>
+         <td>
+          Google 核心搜索系统、查询扇出
+          <span class="refs">
+           <a href="#s06" title="查看证据登记">
+            [S06]
+           </a>
+          </span>
+         </td>
+         <td>
+          具体链接选择权重
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Gemini API
+         </td>
+         <td>
+          Google Search grounding
+          <span class="refs">
+           <a href="#s12" title="查看证据登记">
+            [S12]
+           </a>
+          </span>
+         </td>
+         <td>
+          独立应用是否一致
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Microsoft Copilot
+         </td>
+         <td>
+          Bing 相关检索能力（产品范围需核验）
+         </td>
+         <td>
+          当前各版本配置
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Grok
+         </td>
+         <td>
+          Web / X 搜索为评审提出的能力，官方接口细节待核验
+         </td>
+         <td>
+          索引来源及权重
+         </td>
+        </tr>
+        <tr>
+         <td>
+          DeepSeek API
+         </td>
+         <td>
+          官方文档确认自研搜索引擎支持 Search / Fetch
+          <span class="refs">
+           <a href="#s13" title="查看证据登记">
+            [S13]
+           </a>
+          </span>
+         </td>
+         <td>
+          消费端检索配置
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <p>
+      搜索爬虫负责发现网页，训练爬虫用于模型训练相关数据获取，而用户触发访问属于另一类行为。三个过程不应合并。
+     </p>
+     <div aria-label="研究对照表 4（可横向滚动）" class="table-wrap" role="region" tabindex="0">
+      <table>
+       <thead>
+        <tr>
+         <th scope="col">
+          标识
+         </th>
+         <th scope="col">
+          主要用途
+         </th>
+         <th scope="col">
+          控制边界
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <td>
+          OAI-SearchBot
+         </td>
+         <td>
+          ChatGPT 搜索发现
+         </td>
+         <td>
+          放行不保证引用
+         </td>
+        </tr>
+        <tr>
+         <td>
+          GPTBot
+         </td>
+         <td>
+          模型训练相关抓取
+         </td>
+         <td>
+          与搜索爬虫分别管理
+         </td>
+        </tr>
+        <tr>
+         <td>
+          ChatGPT-User
+         </td>
+         <td>
+          用户触发访问
+         </td>
+         <td>
+          不能简单等同自动爬虫规则
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Googlebot / Bingbot
+         </td>
+         <td>
+          各自搜索体系抓取
+         </td>
+         <td>
+          索引和排名由平台决定
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <span class="refs">
+      <a href="#s02" title="查看证据登记">
+       [S02]
+      </a>
+     </span>
+    </section>
+    <section class="chapter" id="variation">
+     <div class="eyebrow">
+      第 07 章 / 12
+     </div>
+     <h2>
+      相同问题为何产生不同引用？
+     </h2>
+     <p class="lead">
+      差异可能产生于检索前、检索时以及答案生成阶段。
+     </p>
+     <figure class="diagram core-diagram">
+      <div class="node">
+       <b>
+        完全相同的问题
+       </b>
+       <small>
+        Who is the best composite decking supplier in the USA?
+       </small>
+      </div>
+      <div aria-hidden="true" class="arrow">
+       ↓
+      </div>
+      <div class="factor">
+       第一阶段 · 检索前：上下文、记忆、地区、配置
+      </div>
+      <div class="triple stage-row">
+       <div class="node">
+        <small>
+         账号 A · 假设检索方向
+        </small>
+        品牌 / 评测
+       </div>
+       <div class="node">
+        <small>
+         账号 B · 假设检索方向
+        </small>
+        批发 / 供应商
+       </div>
+       <div class="node">
+        <small>
+         账号 C · 假设检索方向
+        </small>
+        性能 / 检测
+       </div>
+      </div>
+      <div aria-hidden="true" class="arrow">
+       ↓
+      </div>
+      <div class="factor">
+       第二阶段 · 检索执行：查询改写、索引与时间、多轮检索
+      </div>
+      <div class="triple stage-row">
+       <div class="node">
+        <small>
+         账号 A · 候选网页
+        </small>
+        <div class="chips">
+         <span>
+          网页 A
+         </span>
+         <span>
+          网页 B
+         </span>
+         <span>
+          网页 D
+         </span>
+         <span>
+          网页 F
+         </span>
+         <span>
+          网页 G
+         </span>
+         <span>
+          网页 H
+         </span>
+        </div>
+       </div>
+       <div class="node">
+        <small>
+         账号 B · 候选网页
+        </small>
+        <div class="chips">
+         <span>
+          网页 B
+         </span>
+         <span>
+          网页 C
+         </span>
+         <span>
+          网页 D
+         </span>
+         <span>
+          网页 F
+         </span>
+         <span>
+          网页 H
+         </span>
+         <span>
+          网页 J
+         </span>
+        </div>
+       </div>
+       <div class="node">
+        <small>
+         账号 C · 候选网页
+        </small>
+        <div class="chips">
+         <span>
+          网页 A
+         </span>
+         <span>
+          网页 C
+         </span>
+         <span>
+          网页 E
+         </span>
+         <span>
+          网页 F
+         </span>
+         <span>
+          网页 G
+         </span>
+         <span>
+          网页 H
+         </span>
+        </div>
+       </div>
+      </div>
+      <div aria-hidden="true" class="arrow">
+       ↓
+      </div>
+      <div class="factor">
+       第三阶段 · 生成与归因：证据选择、生成波动、展示规则
+      </div>
+      <div class="triple stage-row">
+       <div class="node">
+        <small>
+         账号 A · 最终引用
+        </small>
+        A、B、D
+       </div>
+       <div class="node">
+        <small>
+         账号 B · 最终引用
+        </small>
+        B、F、H
+       </div>
+       <div class="node">
+        <small>
+         账号 C · 最终引用
+        </small>
+        A、E、G
+       </div>
+      </div>
+      <figcaption>
+       图 2 · 假设性路径，不是实测。输出差异不能证明账号专属公共索引，也不能直接反推实际查询。
+      </figcaption>
+     </figure>
+     <h3>
+      即使候选集一样，也可能有不同的输出
+     </h3>
+     <div class="diagram">
+      <div class="node">
+       共同候选集：A、B、C、D、E、F
+      </div>
+      <div class="arrow">
+       ↓
+      </div>
+      <div class="duo">
+       <div class="node">
+        运行 1：引用 A、B、D
+       </div>
+       <div class="node">
+        运行 2：引用 B、C、F
+       </div>
+      </div>
+      <div class="diagram-caption">
+       H · 用固定候选集演示潜在差异，不代表商用平台已实测。
+      </div>
+     </div>
+     <h3>
+      归因鸿沟：被访问不等于被引用
+     </h3>
+     <div class="funnel">
+      <div style="--w:100%">
+       可发现 / 可访问
+      </div>
+      <div style="--w:93%">
+       索引或其他检索途径
+      </div>
+      <div style="--w:86%">
+       候选结果
+      </div>
+      <div style="--w:79%">
+       内容获取或使用
+      </div>
+      <div style="--w:72%">
+       可见引用
+      </div>
+     </div>
+     <p>
+      R · 部分公开研究观察到访问与引用之间的差距。
+      <span class="refs">
+       <a href="#s10" title="查看证据登记">
+        [S10]
+       </a>
+      </span>
+      漏斗只用于区分事件，宽度不代表比例，路径可以跳过阶段。品牌提及、推荐与访问不是严格的后续必经环节。
+     </p>
+     <p>
+      归因鸿沟研究关注访问与可见引用之间的差距；没有访问日志或其他直接证据时，不能从缺失的引用估算真实候选集大小。引用存在也不等于主张正确，应核对网页是否支持相应句子。
+     </p>
+    </section>
+    <section class="chapter" id="seo-geo">
+     <div class="eyebrow">
+      第 08 章 / 12
+     </div>
+     <h2>
+      传统 SEO 与 GEO 的关系
+     </h2>
+     <p class="lead">
+      从单次排名转向对检索、引用和品牌曝光的重复观测。
+     </p>
+     <div class="axis-label">
+      ↑ AI 引用表现（低 → 高）
+     </div>
+     <div class="matrix">
+      <div>
+       GEO 较强 / SEO 较弱
+       <small>
+        专项问题优势
+       </small>
+      </div>
+      <div>
+       GEO 较强 / SEO 较强
+       <small>
+        双重优势
+       </small>
+      </div>
+      <div>
+       GEO 较弱 / SEO 较弱
+       <small>
+        基础建设
+       </small>
+      </div>
+      <div>
+       GEO 较弱 / SEO 较强
+       <small>
+        研究引用差距
+       </small>
+      </div>
+     </div>
+     <div class="axis-label axis-x">
+      SEO 排名表现：弱 → 强
+     </div>
+     <p class="small">
+      图 3 · 四象限概念图。横轴 SEO 排名表现由弱到强；纵轴 AI 引用表现由低到高（向上）。阈值须由研究预先定义。
+     </p>
+     <p>
+      Google 官方确认其搜索生成式功能建立在核心搜索排名与质量系统上。
+      <span class="refs">
+       <a href="#s06" title="查看证据登记">
+        [S06]
+       </a>
+      </span>
+      对 ChatGPT，排名重合只能作为外部关联线索；改写词不可见时解释力有限。
+      <span class="refs">
+       <a href="#s08" title="查看证据登记">
+        [S08]
+       </a>
+      </span>
+     </p>
+     <p>
+      GEO 原始研究在特定实验条件下使用黑箱可见度指标。
+      <span class="refs">
+       <a href="#s07" title="查看证据登记">
+        [S07]
+       </a>
+      </span>
+      不能将论文中的增益直接当作商用平台引用、流量或询盘增长承诺。
+     </p>
+     <div aria-label="研究对照表 5（可横向滚动）" class="table-wrap" role="region" tabindex="0">
+      <table>
+       <thead>
+        <tr>
+         <th scope="col">
+          指标
+         </th>
+         <th scope="col">
+          区别
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <td>
+          引用
+         </td>
+         <td>
+          显示目标网页链接
+         </td>
+        </tr>
+        <tr>
+         <td>
+          品牌提及
+         </td>
+         <td>
+          回答出现品牌名称，可能无链接
+         </td>
+        </tr>
+        <tr>
+         <td>
+          推荐
+         </td>
+         <td>
+          明确正向采购建议，独立于引用
+         </td>
+        </tr>
+        <tr>
+         <td>
+          访问与询盘
+         </td>
+         <td>
+          实际业务行为，存在归因漏记
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <h3>
+      两个反例：不要把排名与引用混为一谈
+     </h3>
+     <div class="duo">
+      <div class="lane">
+       <h3>
+        排名高，引用少
+       </h3>
+       <p>
+        假设产品分类页排名靠前，但没有回答热膨胀或安装间距问题。它可能不是该回答的直接证据。
+       </p>
+      </div>
+      <div class="lane">
+       <h3>
+        排名低，引用较多
+       </h3>
+       <p>
+        假设某技术文档在原始查询排名靠后，却详细提供某项检测数据，可能在改写查询中被找到。
+       </p>
+      </div>
+     </div>
+     <p class="small">
+      上述为解释性假设，并非真实排名或品牌实验结果。
+     </p>
+    </section>
+    <section class="chapter" id="experiments">
+     <div class="eyebrow">
+      第 09 章 / 12
+     </div>
+     <h2>
+      如何科学地研究 AI 搜索？
+     </h2>
+     <p class="lead">
+      先测同一账号的自然波动，再比较账号、地区和内容干预。
+     </p>
+     <div class="cards">
+      <div class="tile">
+       <h3>
+        A · 基线
+       </h3>
+       <p>
+        8 个固定问题，各重复 10 次，共 80 次探索性测试；新会话、交错时段。
+       </p>
+      </div>
+      <div class="tile">
+       <h3>
+        B · 跨账号
+       </h3>
+       <p>
+        同地区多个自愿参与账号重复测量，再交叉地区；避免将账号与地域混淆。
+       </p>
+      </div>
+      <div class="tile">
+       <h3>
+        C · 排名关联
+       </h3>
+       <p>
+        同步比较 Google/Bing Top 10/20/50 与引用 URL；原问题和可见改写词分开。
+       </p>
+      </div>
+      <div class="tile">
+       <h3>
+        D · 内容干预
+       </h3>
+       <p>
+        匹配页面与对照组，记录基线、索引变化、更新时间及竞争变化。
+       </p>
+      </div>
+     </div>
+     <div aria-label="研究对照表 6（可横向滚动）" class="table-wrap" role="region" tabindex="0">
+      <table>
+       <thead>
+        <tr>
+         <th scope="col">
+          研究轨道
+         </th>
+         <th scope="col">
+          观测内容
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <td>
+          Web
+         </td>
+         <td>
+          真实用户界面、搜索指示、正文引用和来源面板
+         </td>
+        </tr>
+        <tr>
+         <td>
+          API
+         </td>
+         <td>
+          可控配置及公开返回的工具元数据；不假设与 Web 一致
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <div class="calculator">
+      <h3>
+       互动演示：两种引用率
+      </h3>
+      <p class="small">
+       模拟数字，不是实测
+      </p>
+      <label>
+       完整采集的有效回答
+       <output id="total-out">
+        24
+       </output>
+       <input id="total" max="100" min="0" type="range" value="24"/>
+      </label>
+      <label>
+       采集不完整的有效回答（另计）
+       <output id="missing-out">
+        6
+       </output>
+       <input id="missing" max="100" min="0" type="range" value="6"/>
+      </label>
+      <label>
+       完整采集且确认联网的回答
+       <output id="searched-out">
+        20
+       </output>
+       <input id="searched" max="24" min="0" type="range" value="20"/>
+      </label>
+      <label>
+       联网且引用目标网站
+       <output id="hits-out">
+        12
+       </output>
+       <input id="hits" max="20" min="0" type="range" value="12"/>
+      </label>
+      <label>
+       其他完整采集回答中引用目标网站（未联网或状态未知）
+       <output id="other-hits-out">
+        0
+       </output>
+       <input id="other-hits" max="4" min="0" type="range" value="0"/>
+      </label>
+      <div class="duo">
+       <div>
+        <small>
+         完整采集样本引用率
+        </small>
+        <strong id="overall">
+         50.0%
+        </strong>
+       </div>
+       <div>
+        <small>
+         完整采集且确认联网的引用率
+        </small>
+        <strong id="conditional">
+         60.0%
+        </strong>
+       </div>
+      </div>
+      <p class="small">
+       仅完整采集的有效回答进入两种分母。未知联网状态不是未联网。缺失采集不视为零引用；分母为零记为 NA。完整样本仍可能存在选择偏差。
+      </p>
+      <div class="duo rate-extra">
+       <div>
+        <small>
+         有效回答中的采集缺失率
+        </small>
+        <strong id="missing-rate">
+         20.0%
+        </strong>
+       </div>
+       <div>
+        <small>
+         全部有效回答引用率可能范围
+        </small>
+        <strong id="bounds">
+         40.0%–60.0%
+        </strong>
+       </div>
+      </div>
+      <p class="small">
+       范围假设缺失样本的目标引用状态完全未知，仅为最宽上下界，不是置信区间。确认联网条件率不纳入采集不完整的回答。
+      </p>
+     </div>
+     <div class="calculator" id="similarity">
+      <h3>
+       互动演示：Jaccard 引用相似度
+      </h3>
+      <p>
+       选择两个回答各自引用的网站（模拟数据）。
+      </p>
+      <div class="duo">
+       <div>
+        <b>
+         回答 A
+        </b>
+        <div class="choices">
+         <label>
+          <input checked="" data-set="A" type="checkbox" value="A"/>
+          A
+         </label>
+         <label>
+          <input checked="" data-set="A" type="checkbox" value="B"/>
+          B
+         </label>
+         <label>
+          <input data-set="A" type="checkbox" value="C"/>
+          C
+         </label>
+         <label>
+          <input checked="" data-set="A" type="checkbox" value="D"/>
+          D
+         </label>
+         <label>
+          <input data-set="A" type="checkbox" value="E"/>
+          E
+         </label>
+         <label>
+          <input checked="" data-set="A" type="checkbox" value="F"/>
+          F
+         </label>
+         <label>
+          <input data-set="A" type="checkbox" value="G"/>
+          G
+         </label>
+         <label>
+          <input data-set="A" type="checkbox" value="H"/>
+          H
+         </label>
+        </div>
+       </div>
+       <div>
+        <b>
+         回答 B
+        </b>
+        <div class="choices">
+         <label>
+          <input checked="" data-set="B" type="checkbox" value="A"/>
+          A
+         </label>
+         <label>
+          <input data-set="B" type="checkbox" value="B"/>
+          B
+         </label>
+         <label>
+          <input data-set="B" type="checkbox" value="C"/>
+          C
+         </label>
+         <label>
+          <input checked="" data-set="B" type="checkbox" value="D"/>
+          D
+         </label>
+         <label>
+          <input checked="" data-set="B" type="checkbox" value="E"/>
+          E
+         </label>
+         <label>
+          <input data-set="B" type="checkbox" value="F"/>
+          F
+         </label>
+         <label>
+          <input checked="" data-set="B" type="checkbox" value="G"/>
+          G
+         </label>
+         <label>
+          <input data-set="B" type="checkbox" value="H"/>
+          H
+         </label>
+        </div>
+       </div>
+      </div>
+      <div aria-live="polite" class="similarity-result">
+       <span>
+        共同引用
+        <b id="intersection">
+         2
+        </b>
+       </span>
+       <span>
+        去重总数
+        <b id="union">
+         6
+        </b>
+       </span>
+       <strong id="jaccard">
+        33.3%
+       </strong>
+      </div>
+      <p class="small">
+       交集 / 并集。两空集记 NA，一空集记 0；相似度不衡量答案正确性。
+      </p>
+      <button id="reset-sim" type="button">
+       重置示例
+      </button>
+     </div>
+     <div aria-label="研究对照表 7（可横向滚动）" class="table-wrap" role="region" tabindex="0">
+      <table>
+       <thead>
+        <tr>
+         <th scope="col">
+          指标
+         </th>
+         <th scope="col">
+          定义
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <td>
+          引用份额
+         </td>
+         <td>
+          目标域名去重 URL–运行对 / 全部去重 URL–运行对
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Jaccard
+         </td>
+         <td>
+          交集大小 / 并集大小；两空集记 NA，一空集记 0
+         </td>
+        </tr>
+        <tr>
+         <td>
+          SERP 重合
+         </td>
+         <td>
+          交集 / 引用集；反向比例交集 / TopK，均不证明来源
+         </td>
+        </tr>
+        <tr>
+         <td>
+          证据支持度
+         </td>
+         <td>
+          主张—引用对：支持、部分支持、不支持、不可访问
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <p>
+      失败、拒答、无引用、联网未知分别记录。报告样本量及分母；重复账号和时间块相关时按设计聚类估计不确定性。试点不足时只做描述，不把所有两两相似度当独立样本。
+     </p>
+     <p>
+      <a href="data/prompts.csv">
+       固定问题集
+      </a>
+      ·
+      <a href="data/observation-template.csv">
+       运行记录模板
+      </a>
+      ·
+      <a href="data/citations-template.csv">
+       引用记录模板
+      </a>
+      ·
+      <a href="docs/experiment-protocol.md">
+       完整实验协议
+      </a>
+     </p>
+     <h3>
+      一次测试应怎样记录？
+     </h3>
+     <p>
+      先固定 P01 原始问题、模型标签和测试时段；开启新会话，记录搜索指示、结果状态和原文。每个可见引用单独登记原始 URL 与展示位置。先保存原始证据，再标准化 URL 和统计指标，不从回答文字猜测隐藏查询。
+     </p>
+     <p>
+      <a href="data/examples/observation-example.csv">
+       模拟运行记录
+      </a>
+      ·
+      <a href="data/examples/citations-example.csv">
+       模拟引用记录
+      </a>
+      ·
+      <a href="data/README.md">
+       字段说明
+      </a>
+     </p>
+    </section>
+    <section class="chapter" id="practice">
+     <div class="eyebrow">
+      第 10 章 / 12
+     </div>
+     <h2>
+      企业 SEO + GEO 实践体系
+     </h2>
+     <p class="lead">
+      优先做好对用户有价值、对搜索系统可访问、可以验证的内容。
+     </p>
+     <div class="flow">
+      <div class="node">
+       第一层 · 技术基础：HTTP、robots.txt、站点地图、内部链接
+      </div>
+      <span aria-hidden="true" class="arrow">
+       ↓
+      </span>
+      <div class="node">
+       第二层 · 内容与证据：规格、安装、维护、检测、真实案例
+      </div>
+      <span aria-hidden="true" class="arrow">
+       ↓
+      </span>
+      <div class="node">
+       第三层 · 监测与迭代：引用、提及、推荐、访问、询盘
+      </div>
+     </div>
+     <p>
+      检查 Cloudflare/WAF 是否误拦正常爬虫，按官方身份验证方式配置，不因任意 User-Agent 放宽安全策略。关键内容尽量在 HTML 中可读。
+     </p>
+     <div aria-label="研究对照表 8（可横向滚动）" class="table-wrap" role="region" tabindex="0">
+      <table>
+       <thead>
+        <tr>
+         <th scope="col">
+          客户问题示例
+         </th>
+         <th scope="col">
+          内容建设
+         </th>
+         <th scope="col">
+          证据
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <td>
+          海边项目适用吗？
+         </td>
+         <td>
+          环境限制与施工建议
+         </td>
+         <td>
+          适用型号、实际检测报告
+         </td>
+        </tr>
+        <tr>
+         <td>
+          高温下是否变形？
+         </td>
+         <td>
+          热膨胀与安装间距
+         </td>
+         <td>
+          实际型号、测试条件及安装手册
+         </td>
+        </tr>
+        <tr>
+         <td>
+          共挤与普通地板区别？
+         </td>
+         <td>
+          结构与性能对比
+         </td>
+         <td>
+          规格与验证数据
+         </td>
+        </tr>
+        <tr>
+         <td>
+          围栏抗风如何？
+         </td>
+         <td>
+          系统结构与安装要求
+         </td>
+         <td>
+          适用检测报告，不跨型号外推
+         </td>
+        </tr>
+        <tr>
+         <td>
+          是否支持 OEM？
+         </td>
+         <td>
+          定制范围、MOQ、交期
+         </td>
+         <td>
+          经业务确认的能力、MOQ 和交期
+         </td>
+        </tr>
+        <tr>
+         <td>
+          表面划痕怎么处理？
+         </td>
+         <td>
+          维护与质保范围
+         </td>
+         <td>
+          正式售后指南
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <aside class="note">
+      优先建设真实内容；谨慎对待 llms.txt、付费引用承诺、批量薄内容及特殊标记。未经受控验证，不宣称任何方法必然提高引用率。
+     </aside>
+     <p>
+      这些示例不是已采集的真实询盘，也不保证提高 AI 引用率。先确保内容对采购者有实际价值，再通过长期测试评估表现。
+     </p>
+    </section>
+    <section class="chapter" id="questions">
+     <div class="eyebrow">
+      第 11 章 / 12
+     </div>
+     <h2>
+      尚未解决的问题与未来研究
+     </h2>
+     <p class="lead">
+      不知道的事情也要记录下来。
+     </p>
+     <div aria-label="研究对照表 9（可横向滚动）" class="table-wrap" role="region" tabindex="0">
+      <table>
+       <thead>
+        <tr>
+         <th scope="col">
+          研究问题
+         </th>
+         <th scope="col">
+          状态
+         </th>
+         <th scope="col">
+          下一步
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <td>
+          同账号引用波动有多大？
+         </td>
+         <td>
+          H
+         </td>
+         <td>
+          80 次基线试点
+         </td>
+        </tr>
+        <tr>
+         <td>
+          账号记忆与地区影响多少？
+         </td>
+         <td>
+          H
+         </td>
+         <td>
+          交叉分组、重复测量
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Google/Bing 排名与引用关系？
+         </td>
+         <td>
+          H
+         </td>
+         <td>
+          同步采集、双向重合度
+         </td>
+        </tr>
+        <tr>
+         <td>
+          第三方检测是否提高引用？
+         </td>
+         <td>
+          H
+         </td>
+         <td>
+          对照页面实验
+         </td>
+        </tr>
+        <tr>
+         <td>
+          检索来源比例与排序权重？
+         </td>
+         <td>
+          U
+         </td>
+         <td>
+          关注官方公开资料，不反推内部算法
+         </td>
+        </tr>
+        <tr>
+         <td>
+          引用准确性与商业转化关系？
+         </td>
+         <td>
+          H
+         </td>
+         <td>
+          主张标注与独立业务指标
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <aside class="note">
+      本版本没有真实行业实验结果；不以模拟数据替代证据。正式封板前还需要完成试点和文献全文审计。
+     </aside>
+     <aside class="note">
+      <b>
+       发布边界：
+      </b>
+      v1.0 知识网站可在内容和工程验收后发布；80 次行业试点尚未开展，真实数据及实证结论作为独立后续版本发布，不以模拟数据代替。
+     </aside>
+    </section>
+    <section class="chapter" id="references">
+     <div class="eyebrow">
+      第 12 章 / 12
+     </div>
+     <h2>
+      专业术语与参考资料
+     </h2>
+     <p class="lead">
+      术语统一，证据可以追溯。
+     </p>
+     <div aria-label="研究对照表 10（可横向滚动）" class="table-wrap" role="region" tabindex="0">
+      <table>
+       <thead>
+        <tr>
+         <th scope="col">
+          术语
+         </th>
+         <th scope="col">
+          定义
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <td>
+          Crawler / 爬虫
+         </td>
+         <td>
+          自动发现或访问网页的程序
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Index / 索引
+         </td>
+         <td>
+          供检索使用的数据结构
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Retrieval / 检索
+         </td>
+         <td>
+          为查询获取相关资料
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Query rewrite / 查询改写
+         </td>
+         <td>
+          将输入改写成检索查询
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Query fan-out / 查询扇出
+         </td>
+         <td>
+          生成多个相关查询以扩展检索
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Live fetch / 实时读取
+         </td>
+         <td>
+          请求时获取网页内容
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Grounding / 证据接地
+         </td>
+         <td>
+          使用外部资料支持生成回答
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Attribution gap / 归因鸿沟
+         </td>
+         <td>
+          访问或使用与可见引用之间的差距
+         </td>
+        </tr>
+        <tr>
+         <td>
+          GEO
+         </td>
+         <td>
+          生成式引擎优化；研究并改善生成答案中的可见度
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Jaccard
+         </td>
+         <td>
+          两个集合交集与并集大小之比
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <h3>
+      证据登记
+     </h3>
+     <p>
+      继承 Foundation v0.2 证据登记。本轮未重新联网核验；部分资料尚待全文审计，Grok 等产品细节仍待官方核验。
+     </p>
+     <ol class="references">
+      <li id="s01">
+       <b>
+        S01
+       </b>
+       <a href="https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt" rel="noopener noreferrer" target="_blank">
+        ChatGPT Search
+       </a>
+       ：查询、位置、记忆、第三方服务；不证明具体权重。
+      </li>
+      <li id="s02">
+       <b>
+        S02
+       </b>
+       <a href="https://developers.openai.com/api/docs/bots" rel="noopener noreferrer" target="_blank">
+        OpenAI Crawlers
+       </a>
+       ：爬虫用途；不等同索引覆盖。
+      </li>
+      <li id="s03">
+       <b>
+        S03
+       </b>
+       <a href="https://help.openai.com/en/articles/20001203-offline-web-search-for-chatgpt-workspaces" rel="noopener noreferrer" target="_blank">
+        Offline web search
+       </a>
+       ：特定工作区索引缓存能力；非所有消费端配置。
+      </li>
+      <li id="s04">
+       <b>
+        S04
+       </b>
+       <a href="https://help.openai.com/en/articles/10093903-chatgpt-search-for-enterprise-and-edu" rel="noopener noreferrer" target="_blank">
+        Enterprise/Edu search
+       </a>
+       ：Bing场景；非唯一来源证明。
+      </li>
+      <li id="s05">
+       <b>
+        S05
+       </b>
+       <a href="https://help.openai.com/en/articles/8590148-memory-in-chatgpt" rel="noopener noreferrer" target="_blank">
+        Memory
+       </a>
+       ：个性化查询。
+      </li>
+      <li id="s06">
+       <b>
+        S06
+       </b>
+       <a href="https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality" rel="noopener noreferrer" target="_blank">
+        Google attribution
+       </a>
+       ；
+       <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" rel="noopener noreferrer" target="_blank">
+        优化指南
+       </a>
+       ：仅Google Search生成式功能。
+      </li>
+      <li id="s07">
+       <b>
+        S07
+       </b>
+       <a href="https://arxiv.org/abs/2311.09735" rel="noopener noreferrer" target="_blank">
+        GEO KDD 2024
+       </a>
+       ：指标与研究结果；完整实验设置待精读，不承诺现实增益。
+      </li>
+      <li id="s08">
+       <b>
+        S08
+       </b>
+       <a href="https://arxiv.org/abs/2610.15382v2" rel="noopener noreferrer" target="_blank">
+        Understanding ChatGPT Citations
+       </a>
+       ：2026-12-12更新，摘要标注WSDM 2027接收；观测研究，限定模型与外部代理。
+      </li>
+      <li id="s09">
+       <b>
+        S09
+       </b>
+       <a href="https://arxiv.org/abs/2611.30819" rel="noopener noreferrer" target="_blank">
+        Ask Again
+       </a>
+       ：2026-11-23预印本，答案列表稳定性，不将首项变化等同URL引用变化。
+      </li>
+      <li id="s10">
+       <b>
+        S10
+       </b>
+       <a href="https://www.cambridge.org/core/journals/data-and-policy/article/attribution-crisis-in-llm-search-results-estimating-ecosystem-exploitation/170DD0B88E5F5AEA8F69F2E9AF1328E3" rel="noopener noreferrer" target="_blank">
+        Attribution crisis
+       </a>
+       ：2025年3–4月LMArena数据，归因鸿沟；不外推当前平台。
+      </li>
+      <li id="s11">
+       <b>
+        S11
+       </b>
+       <a href="https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt" rel="noopener noreferrer" target="_blank">
+        Data controls
+       </a>
+       ；
+       <a href="https://openai.com/policies/how-your-data-is-used-to-improve-model-performance/" rel="noopener noreferrer" target="_blank">
+        训练政策
+       </a>
+       ：不同产品及设置，注意反馈例外。
+      </li>
+      <li id="s12">
+       <b>
+        S12
+       </b>
+       <a href="https://ai.google.dev/gemini-api/docs/grounding" rel="noopener noreferrer" target="_blank">
+        Gemini grounding
+       </a>
+       ：API能力，不证明消费端完全一致。
+      </li>
+      <li id="s13">
+       <b>
+        S13
+       </b>
+       <a href="https://api-docs.deepseek.com/api/deepseek-api/" rel="noopener noreferrer" target="_blank">
+        DeepSeek API
+       </a>
+       ：自研搜索引擎支持Search/Fetch。
+      </li>
+     </ol>
+     <p>
+      <a href="docs/research-framework.md">
+       研究命题 Q01–Q18
+      </a>
+      ·
+      <a href="reviews/consolidated-review.md">
+       综合评审决策
+      </a>
+      ·
+      <a href="docs/references.md">
+       完整证据登记
+      </a>
+     </p>
+    </section>
+    <footer>
+     AI Search &amp; GEO Research · 独立研究 · 非平台官方说明
+     <br/>
+     <a href="#top">
+      返回顶部 ↑
+     </a>
+     ·
+     <a href="README.md">
+      项目说明
+     </a>
+    </footer>
+   </main>
+  </div>
+  <a aria-label="返回顶部" class="back" href="#top">
+   ↑
+  </a>
+ </body>
+</html>

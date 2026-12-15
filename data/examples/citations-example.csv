@@ -1,0 +1,2 @@
+﻿run_id,citation_id,placement,raw_url,normalized_url,domain,claim,support_label,notes
+SIM-001,C01,inline,https://site-a.example/spec,https://site-a.example/spec,site-a.example,,unknown,虚构网址

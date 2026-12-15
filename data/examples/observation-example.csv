@@ -1,0 +1,4 @@
+﻿run_id,prompt_id,exact_prompt,utc_time,platform,product,visible_model,reasoning_mode,account_pseudonym,region,language,memory_status,custom_instruction_status,session_type,search_mode,search_observed,search_evidence,outcome,query_observed,raw_answer_path,screenshot_path,brand_mentions,recommendations,notes,citation_capture
+SIM-001,P01,Who is the best composite decking supplier in the USA?,,SIMULATION,示例,,,SIM-A,,,,,,,yes,,valid,,,,,,虚构数据，不用于实测统计,complete
+SIM-002,P01,Who is the best composite decking supplier in the USA?,,SIMULATION,示例,,,SIM-A,,,,,,,unknown,,valid,,,,,,虚构数据，不用于实测统计,complete
+SIM-003,P01,Who is the best composite decking supplier in the USA?,,SIMULATION,示例,,,SIM-A,,,,,,,yes,,error,,,,,,虚构数据，不用于实测统计,missing
