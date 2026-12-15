@@ -4,12 +4,12 @@
   <meta charset="utf-8"/>
   <meta content="width=device-width,initial-scale=1" name="viewport"/>
   <title>
-   AI 搜索机制与 GEO 深度研究
+   AI 搜索机制、SEO 与 GEO 深度研究
   </title>
   <link href="assets/css/style.css" rel="stylesheet"/>
   <script defer="" src="assets/js/main.js">
   </script>
-  <meta content="研究 AI 搜索、账号知识边界、网页检索和引用机制，以及 SEO 与 GEO 的关系。" name="description"/>
+  <meta content="研究 AI 搜索机制、网页引用、传统 SEO 与 GEO 的关系，以及 2025—2026 年行业证据和 B2B 实践。" name="description"/>
  </head>
  <body>
   <a class="skip" href="#main">
@@ -24,7 +24,7 @@
      </span>
     </a>
     <span class="version">
-     研究专题 · 正式版
+     研究专题 · v1.1.0
     </span>
     <button aria-controls="toc" aria-expanded="false" id="menu">
      目录
@@ -44,10 +44,10 @@
       ×
      </button>
     </div>
-    <div class="nav-group">
-     基础认识
-    </div>
-    <a href="#overview">
+    <details class="toc-group" open>
+     <summary class="nav-group">基础认识</summary>
+     <div class="toc-links">
+      <a href="#overview">
      <span>
       01
      </span>
@@ -65,10 +65,12 @@
      </span>
      全球独立账号与知识传播
     </a>
-    <div class="nav-group">
-     核心技术机制
-    </div>
-    <a href="#search">
+     </div>
+    </details>
+    <details class="toc-group" open>
+     <summary class="nav-group">核心技术机制</summary>
+     <div class="toc-links">
+      <a href="#search">
      <span>
       04
      </span>
@@ -92,10 +94,12 @@
      </span>
      相同问题为何产生不同引用？
     </a>
-    <div class="nav-group">
-     研究与企业实践
-    </div>
-    <a href="#seo-geo">
+     </div>
+    </details>
+    <details class="toc-group" open>
+     <summary class="nav-group">研究与企业实践</summary>
+     <div class="toc-links">
+      <a href="#seo-geo">
      <span>
       08
      </span>
@@ -113,10 +117,12 @@
      </span>
      企业 SEO + GEO 实践体系
     </a>
-    <div class="nav-group">
-     长期知识积累
-    </div>
-    <a href="#questions">
+     </div>
+    </details>
+    <details class="toc-group" open>
+     <summary class="nav-group">长期知识积累</summary>
+     <div class="toc-links">
+      <a href="#questions">
      <span>
       11
      </span>
@@ -128,9 +134,20 @@
      </span>
      专业术语与参考资料
     </a>
-    <p class="small">
-     v1.0.0 · 持续研究
-    </p>
+     </div>
+    </details>
+    <details class="toc-group" open>
+     <summary class="nav-group">行业研究与趋势 · 2025–2026</summary>
+     <div class="toc-links">
+      <a href="#industry-ahrefs"><span>13</span>Ahrefs 数据与内容研究</a>
+    <a href="#industry-semrush"><span>14</span>Semrush 主题与品牌研究</a>
+    <a href="#industry-google"><span>15</span>Google 官方规范与数据</a>
+    <a href="#industry-behavior"><span>16</span>用户行为</a>
+    <a href="#industry-method"><span>17</span>现代 SEO 方法体系</a>
+    <a href="#industry-action"><span>18</span>B2B 实践与执行闭环</a>
+     </div>
+    </details>
+    <p class="small">v1.1.0 · 持续研究</p>
    </nav>
    <button aria-label="关闭目录" hidden="" id="overlay" tabindex="-1">
    </button>
@@ -142,10 +159,10 @@
      <h1>
       AI 搜索机制
       <br/>
-      与 GEO 深度研究
+      SEO 与 GEO 深度研究
      </h1>
      <p>
-      AI 引用的网页究竟来自哪里？从模型智能、全球知识传播，到信息检索、网页引用与品牌可见度。
+      从模型智能、全球知识传播、网页检索与引用机制，到 2025—2026 年 SEO 行业研究、数据验证与企业实践。
      </p>
      <div class="hero-line">
       <span>
@@ -173,24 +190,23 @@
      <a class="start" href="#overview">
       开始阅读 ↓
      </a>
+     <p class="small">两条阅读路径：<a href="#overview">机制、实验与证据基础（01–12）</a> · <a href="#industry-ahrefs">行业研究与企业应用（13–18）</a></p>
+     <div class="hero-stats" aria-label="研究规模"><div><strong>18</strong><span>研究章节</span></div><div><strong>24</strong><span>行业证据条目</span></div><div><strong>17</strong><span>新增研究与教学图</span></div><div><strong>2</strong><span>交互演示</span></div></div>
      <div class="hero-meta">
       <span>
-       12 个研究章节
-      </span>
-      <span>
-       机制图与实验方法
+       机制图 · 行业研究 · 实验方法
       </span>
       <span>
        研究状态：尚无行业实测
       </span>
       <span>
-       v1.0.0 · 2026-12-15
+       v1.1.0 · 2026-12-15
       </span>
      </div>
     </div>
     <section class="chapter" id="overview">
      <div class="eyebrow">
-      第 01 章 / 12
+      第 01 章 / 18
      </div>
      <h2>
       一分钟读懂 AI 搜索
@@ -274,7 +290,7 @@
     </section>
     <section class="chapter" id="accounts">
      <div class="eyebrow">
-      第 02 章 / 12
+      第 02 章 / 18
      </div>
      <h2>
       AI 模型、智能与账号差异
@@ -423,7 +439,7 @@
     </section>
     <section class="chapter" id="knowledge">
      <div class="eyebrow">
-      第 03 章 / 12
+      第 03 章 / 18
      </div>
      <h2>
       全球独立账号与知识传播
@@ -618,7 +634,7 @@
     </section>
     <section class="chapter" id="search">
      <div class="eyebrow">
-      第 04 章 / 12
+      第 04 章 / 18
      </div>
      <h2>
       传统搜索与生成式 AI 搜索
@@ -916,7 +932,7 @@
     </section>
     <section class="chapter" id="sources">
      <div class="eyebrow">
-      第 05 章 / 12
+      第 05 章 / 18
      </div>
      <h2>
       AI 引用的网页究竟来自哪里？
@@ -1061,7 +1077,7 @@
     </section>
     <section class="chapter" id="platforms">
      <div class="eyebrow">
-      第 06 章 / 12
+      第 06 章 / 18
      </div>
      <h2>
       主流 AI 平台检索机制对比
@@ -1254,7 +1270,7 @@
     </section>
     <section class="chapter" id="variation">
      <div class="eyebrow">
-      第 07 章 / 12
+      第 07 章 / 18
      </div>
      <h2>
       相同问题为何产生不同引用？
@@ -1467,7 +1483,7 @@
     </section>
     <section class="chapter" id="seo-geo">
      <div class="eyebrow">
-      第 08 章 / 12
+      第 08 章 / 18
      </div>
      <h2>
       传统 SEO 与 GEO 的关系
@@ -1605,10 +1621,11 @@
      <p class="small">
       上述为解释性假设，并非真实排名或品牌实验结果。
      </p>
-    </section>
+    <p class="small">延伸研究：<a href="#industry-ahrefs">第 13 章：AI 摘要引用与排名研究</a>；<a href="#industry-method">第 17 章：现代 SEO 能力体系</a>。</p>
+</section>
     <section class="chapter" id="experiments">
      <div class="eyebrow">
-      第 09 章 / 12
+      第 09 章 / 18
      </div>
      <h2>
       如何科学地研究 AI 搜索？
@@ -1968,7 +1985,7 @@
     </section>
     <section class="chapter" id="practice">
      <div class="eyebrow">
-      第 10 章 / 12
+      第 10 章 / 18
      </div>
      <h2>
       企业 SEO + GEO 实践体系
@@ -2087,10 +2104,11 @@
      <p>
       这些示例不是已采集的真实询盘，也不保证提高 AI 引用率。先确保内容对采购者有实际价值，再通过长期测试评估表现。
      </p>
-    </section>
+    <p class="small">实践延伸：<a href="#industry-action">第 18 章：B2B 任务、数据与验收闭环</a>。</p>
+</section>
     <section class="chapter" id="questions">
      <div class="eyebrow">
-      第 11 章 / 12
+      第 11 章 / 18
      </div>
      <h2>
       尚未解决的问题与未来研究
@@ -2190,12 +2208,12 @@
       <b>
        发布边界：
       </b>
-      v1.0.0 知识网站已正式发布；80 次行业试点尚未开展，真实数据及实证结论作为独立后续版本发布，不以模拟数据代替。
+      v1.1.0 行业研究知识网站；80 次行业试点尚未开展，真实数据及实证结论作为独立后续版本发布，不以模拟数据代替。
      </aside>
     </section>
     <section class="chapter" id="references">
      <div class="eyebrow">
-      第 12 章 / 12
+      第 12 章 / 18
      </div>
      <h2>
       专业术语与参考资料
@@ -2445,7 +2463,854 @@
        完整证据登记
       </a>
      </p>
-    </section>
+    <aside class="note"><b>继续阅读 · 行业研究</b><p>前 12 章解释 AI 搜索机制和验证方法。第 13–18 章将公开行业研究与 SEO 实践联系起来，仍采用相同证据纪律。<a href="#industry-ahrefs">进入第 13 章 →</a> · <a href="docs/references.md#行业研究证据登记">行业证据索引</a> · <a href="docs/terminology.md">完整术语表</a></p></aside>
+</section>
+    <section class="chapter" id="industry-ahrefs">
+<div class="eyebrow">第 13 章 / 18</div>
+<h2>Ahrefs：从搜索排名到内容与品牌证据</h2>
+<p class="lead">数据研究用于形成假设，而不是直接推导优化保证。</p>
+<div class="cards">
+<div class="tile">
+<h3>搜索机制</h3>
+<p>查询扩展、检索增强与引用存在平台差异；继续研究候选集与原始 SERP 的重合。</p>
+</div>
+<div class="tile">
+<h3>内容生命周期</h3>
+<p>监测衰退、意图变化与内容重复；更新前固定基线，不能只看发布数量。</p>
+</div>
+<div class="tile">
+<h3>信息增量</h3>
+<p>通过测试、案例、技术文档提供竞争页面没有的有用信息。</p>
+</div>
+<div class="tile">
+<h3>品牌与外链</h3>
+<p>分别监测真实品牌提及、行业相关链接与第三方评价；不购买虚假推荐。</p>
+</div>
+<div class="tile">
+<h3>技术与自动化</h3>
+<p>保证重要内容可访问；研究 API、MCP、审计与智能体，但保持人工审核。</p>
+</div>
+<div class="tile">
+<h3>业务价值</h3>
+<p>将访问、注册、询盘和客户质量分别统计。</p>
+</div>
+</div>
+<p><a href="https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/" target="_blank" rel="noopener noreferrer">I01 · Ahrefs：AI 摘要点击率</a> · <a href="https://ahrefs.com/blog/the-great-decoupling/" target="_blank" rel="noopener noreferrer">I02 · Ahrefs：曝光与点击脱钩</a> · <a href="https://ahrefs.com/blog/ai-overview-brand-correlation/" target="_blank" rel="noopener noreferrer">I03 · Ahrefs：品牌可见度</a> · <a href="https://ahrefs.com/blog/ai-search-traffic-conversions-ahrefs/" target="_blank" rel="noopener noreferrer">I04 · Ahrefs：AI 流量与注册</a> · <a href="https://ahrefs.com/blog/llmstxt-study/" target="_blank" rel="noopener noreferrer">I05 · Ahrefs：llms.txt</a> · <a href="https://ahrefs.com/blog/information-gain/" target="_blank" rel="noopener noreferrer">I06 · Ahrefs：信息增量</a> · <a href="https://ahrefs.com/blog/how-to-rank-in-ai-overviews/" target="_blank" rel="noopener noreferrer">I16 · Ahrefs：AI Overview 优化研究</a>
+</p>
+<p>另两项值得关注的证据：Ahrefs 自站案例中，AI 来源访问者约占 0.5%，注册约占 12.1%（I04）；其 llms.txt 日志观察见下文（I05）。前者不代表制造业转化水平。</p>
+<h3>研究一：点击率的反事实估算</h3>
+<figure class="diagram industry-visual" id="iv-ctr" aria-labelledby="iv-ctr-title">
+<div class="iv-meta">公开研究 · R</div>
+<h3 id="iv-ctr-title">AI 摘要与自然排名第一位点击率</h3>
+<p class="iv-sub">未触发 AI 摘要的研究组</p>
+<div class="iv-chart">
+<div class="iv-row"><span>2023 年 12 月</span>
+<div class="iv-track" aria-hidden="true">
+<div class="iv-fill " style="--iv-width:95%">
+</div>
+</div><b>7.6%</b>
+</div>
+<div class="iv-row"><span>2025 年 12 月</span>
+<div class="iv-track" aria-hidden="true">
+<div class="iv-fill iv-teal" style="--iv-width:48.75%">
+</div>
+</div><b>3.9%</b>
+</div>
+</div>
+<p class="iv-sub">2025 年触发 AI 摘要的研究组</p>
+<div class="iv-chart">
+<div class="iv-row"><span>2023 年 12 月</span>
+<div class="iv-track" aria-hidden="true">
+<div class="iv-fill " style="--iv-width:91.25%">
+</div>
+</div><b>7.3%</b>
+</div>
+<div class="iv-row"><span>2025 年 12 月</span>
+<div class="iv-track" aria-hidden="true">
+<div class="iv-fill iv-teal" style="--iv-width:20%">
+</div>
+</div><b>1.6%</b>
+</div>
+</div>
+<div class="iv-metrics">
+<div><strong>3.73%</strong><small>反事实估计 CTR</small>
+</div>
+<div><strong>1.57%</strong><small>实际观测 CTR</small>
+</div>
+<div><strong>−58%</strong><small>相对差异（约）</small>
+</div>
+</div>
+<figcaption><a href="https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/" target="_blank" rel="noopener noreferrer">I01</a> · 30 万关键词，桌面 GSC 样本。组别数值为约数，条形统一采用 0–8% 尺度；并非随机试验或全站流量降幅。</figcaption>
+</figure>
+<p>R · 研究以 2025 年 12 月是否出现 AI 摘要划分两组，各 15 万关键词；使用桌面 GSC 聚合数据比较 2023 年和 2025 年 12 月。非摘要组的变化作为估计基准。</p>
+<p>以原文未四舍五入的数值计算：(1.5677% − 3.734%) / 3.734% ≈ −58%。该设计不是随机实验，其他 SERP 变化与样本选择可能影响结果。不能把 58% 套到任何网站的点击量。</p>
+<h3>研究二：品牌关联并非算法权重</h3>
+<figure class="diagram industry-visual" id="iv-brand" aria-labelledby="iv-brand-title">
+<div class="iv-meta">公开研究 · R</div>
+<h3 id="iv-brand-title">品牌指标与 AI 摘要可见度的相关性</h3>
+<div class="iv-chart">
+<div class="iv-row"><span>网页品牌提及</span>
+<div class="iv-track" aria-hidden="true">
+<div class="iv-fill iv-teal" style="--iv-width:66.4%">
+</div>
+</div><b>0.664</b>
+</div>
+<div class="iv-row"><span>品牌锚文本</span>
+<div class="iv-track" aria-hidden="true">
+<div class="iv-fill " style="--iv-width:52.7%">
+</div>
+</div><b>0.527</b>
+</div>
+<div class="iv-row"><span>品牌搜索量</span>
+<div class="iv-track" aria-hidden="true">
+<div class="iv-fill " style="--iv-width:39.2%">
+</div>
+</div><b>0.392</b>
+</div>
+<div class="iv-row"><span>DR</span>
+<div class="iv-track" aria-hidden="true">
+<div class="iv-fill " style="--iv-width:32.6%">
+</div>
+</div><b>0.326</b>
+</div>
+<div class="iv-row"><span>引用域数量</span>
+<div class="iv-track" aria-hidden="true">
+<div class="iv-fill " style="--iv-width:29.5%">
+</div>
+</div><b>0.295</b>
+</div>
+<div class="iv-row"><span>外链数量</span>
+<div class="iv-track" aria-hidden="true">
+<div class="iv-fill " style="--iv-width:21.8%">
+</div>
+</div><b>0.218</b>
+</div>
+</div>
+<div class="iv-scale">正相关区间：0 — 1</div>
+<figcaption><a href="https://ahrefs.com/blog/ai-overview-brand-correlation/" target="_blank" rel="noopener noreferrer">I03</a> · Spearman 秩相关；样本筛选见下文。不是算法权重，也不证明因果。</figcaption>
+</figure>
+<p>R · 研究筛选 DR 大于 40、品牌代理关键词月搜索量至少 800 的域名；约 26% 无 AI 摘要提及，相关性分析关注其余约 74%。因此不能代表弱品牌或初创企业；规模、需求与媒体曝光可能是共同影响因素。</p>
+<h3>研究三：查询扇出不是每次联网的同义词</h3>
+<figure class="diagram industry-visual" id="iv-fanout" aria-labelledby="iv-fanout-title">
+<div class="iv-meta">概念图 · H / D</div>
+<h3 id="iv-fanout-title">一个采购问题如何可能产生多个检索任务</h3>
+<div class="iv-focus">哪些复合地板供应商适合欧洲经销商？</div>
+<div class="iv-down" aria-hidden="true">↓</div>
+<div class="iv-cells ">
+<div class="iv-cell"><b>供应商</b><small>制造商与品牌</small>
+</div>
+<div class="iv-cell"><b>产品性能</b><small>规格、测试与认证</small>
+</div>
+<div class="iv-cell"><b>采购条件</b><small>MOQ、交期与批发</small>
+</div>
+<div class="iv-cell"><b>使用证据</b><small>工程案例与评价</small>
+</div>
+</div>
+<div class="iv-down" aria-hidden="true">↓</div>
+<div class="iv-focus">候选来源 → 证据筛选 → 生成答案</div>
+<figcaption>非实际 ChatGPT 查询记录；<a href="https://ahrefs.com/blog/query-fan-out-chatgpt/" target="_blank" rel="noopener noreferrer">I17</a> 的 14.4% 扇出观测比例不等同联网率。</figcaption>
+</figure>
+<p>R · 2026-10-12 的研究分析 2026 年 8–9 月约 6660 万次免费、未登录响应及约 1500 万条扩展查询，14.4% 的响应含扇出查询。作者随后更正：该比例不能等同于联网比例。模型、入口与样本均有限定。</p>
+<p><a href="https://ahrefs.com/blog/query-fan-out-chatgpt/" target="_blank" rel="noopener noreferrer">I17 · 查询扇出研究</a>
+</p>
+<h3>研究四：内容衰退与原创知识</h3>
+<figure class="diagram industry-visual" id="iv-decay" aria-labelledby="iv-decay-title">
+<div class="iv-meta">概念图 · H / D</div>
+<h3 id="iv-decay-title">内容生命周期：何时介入优化？</h3>
+ <svg class="iv-decay" viewBox="0 0 360 190" role="img" aria-labelledby="iv-svg-title iv-svg-desc"><title id="iv-svg-title">内容生命周期示意曲线</title><desc id="iv-svg-desc">发布后增长、稳定、衰退；更新后可能恢复，也可能继续衰退。</desc><path d="M27 18V160H348" fill="none" stroke="#9eb1bf" stroke-width="1.4"/><path d="M28 150C55 148 66 80 98 54S154 42 173 57S206 113 232 125L343 148" fill="none" stroke="#32668a" stroke-width="3"/><path d="M232 125C260 115 270 62 300 56L343 42" fill="none" stroke="#176c68" stroke-width="3" stroke-dasharray="6 4"/><circle cx="232" cy="125" r="4" fill="#176c68"/><g font-size="11" fill="#193548"><text x="33" y="139">发布</text><text x="78" y="40">增长</text><text x="140" y="35">稳定</text><text x="192" y="94">衰退</text><text x="232" y="143" text-anchor="middle">更新</text><text x="343" y="30" text-anchor="end">可能恢复</text><text x="347" y="179" text-anchor="end">时间 →</text><text x="31" y="13">相对表现</text></g></svg>
+ <figcaption><a href="https://ahrefs.com/blog/content-decay/" target="_blank" rel="noopener noreferrer">I18</a> · 无真实流量数值；更新不保证恢复。</figcaption>
+</figure>
+<div class="table-wrap" role="region" aria-label="观测、检查、行动（可横向滚动）" tabindex="0">
+<table>
+<thead>
+<tr><th scope="col">观测</th><th scope="col">检查</th><th scope="col">行动</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>排名稳定、CTR 下降</td><td>同一查询的 SERP 布局、设备与国家</td><td>调整摘要表达；验证是否零点击</td>
+</tr>
+<tr><td>排名持续下降</td><td>意图、竞争内容、索引与内链</td><td>补充资料或重新定位</td>
+</tr>
+<tr><td>同主题页面争夺曝光</td><td>查询与页面映射、Canonical</td><td>评估合并，不机械删除</td>
+</tr>
+<tr><td>内容已过时</td><td>规格、认证、安装规则</td><td>由技术人员确认后更新</td>
+</tr>
+<tr><td>无流量但有采购价值</td><td>询盘路径、销售使用情况</td><td>保留并改进</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>旧文优化应记录变更前后窗口、季节性及同期站点变更；不能把恢复流量全部归功于单次编辑。AI 参与写作时，要求原始资料、事实核查、技术审稿，不以字数验收。</p>
+<p><a href="https://ahrefs.com/blog/content-decay/" target="_blank" rel="noopener noreferrer">I18 · 内容衰退</a> · <a href="https://ahrefs.com/blog/links-matter-less-but-still-matter/" target="_blank" rel="noopener noreferrer">I19 · 外链与排名</a> · <a href="https://ahrefs.com/blog/ai-brand-visibility-correlations/" target="_blank" rel="noopener noreferrer">I20 · 跨平台品牌相关性</a>
+</p>
+<aside class="note">llms.txt：97% 指已存在的文件在一个月内未收到请求，不是全部 137K 域名的比例。访问不等于引用；不建议为了未经验证的效果优先开发。</aside>
+<h3>研究五：排名、引用与页面价值</h3>
+<div class="table-wrap" role="region" aria-label="研究发现、解释与行动（可横向滚动）" tabindex="0">
+<table>
+<thead>
+<tr><th scope="col">研究发现</th><th scope="col">解释与行动</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>2026 年 Ahrefs 更新研究：约 38% 的 AI Overview 引用来自原查询前十名</td><td>不能将其余来源都归因于查询扇出；研究解析方法也有变化。继续对照原查询及相关主题，不放弃排名优化。</td>
+</tr>
+<tr><td>Ahrefs 自站：约 80% 的 AI 引荐访问进入首页、产品页和免费工具</td><td>仅为自身网站的页面类型分布；B2B 可独立比较产品、分类、工厂与技术指南的引荐访问和询盘。</td>
+</tr>
+<tr><td>百万 SERP 外链研究：外链数量相关系数 0.248</td><td>关联随查询类型变化，不是排名权重；建设真实且相关的行业链接，而不是按 DR 或数量购买。</td>
+</tr>
+<tr><td>搜索需求生命周期</td><td>需求可能萌芽、增长、成熟或衰退；结合时间趋势、业务价值和季节性，避免只按当前搜索量选题。</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="small"><a href="https://ahrefs.com/blog/ai-overview-citations-top-10/" target="_blank" rel="noopener noreferrer">I22 · AI 摘要引用</a> · <a href="https://ahrefs.com/blog/ai-search-traffic-by-page-type-ahrefs/" target="_blank" rel="noopener noreferrer">I23 · 页面类型</a> · <a href="https://ahrefs.com/blog/search-demand-lifecycle/" target="_blank" rel="noopener noreferrer">I24 · 需求生命周期</a> · <a href="https://ahrefs.com/blog/links-matter-less-but-still-matter/" target="_blank" rel="noopener noreferrer">I19 · 外链研究</a>
+</p>
+</section>
+<section class="chapter" id="industry-semrush">
+<div class="eyebrow">第 14 章 / 18</div>
+<h2>Semrush：主题级竞争与 AI 可见度</h2>
+<p class="lead">以同一主题连接关键词、用户问题、内容页面与品牌竞争。</p>
+<figure class="diagram industry-visual" id="iv-topic" aria-labelledby="iv-topic-title">
+<div class="iv-meta">概念图 · H / D</div>
+<h3 id="iv-topic-title">主题级竞争研究</h3>
+<div class="iv-focus">主题：欧洲复合地板批发采购</div>
+<div class="iv-down" aria-hidden="true">↓</div>
+<div class="iv-cells ">
+<div class="iv-cell"><b>关键词</b><small>供应商、批发、制造商</small>
+</div>
+<div class="iv-cell"><b>用户问题</b><small>认证、供货、售后</small>
+</div>
+<div class="iv-cell"><b>页面资产</b><small>产品、工厂、技术案例</small>
+</div>
+</div>
+<div class="iv-down" aria-hidden="true">↓</div>
+<div class="iv-cells ">
+<div class="iv-cell"><b>传统搜索</b><small>曝光、点击、排名</small>
+</div>
+<div class="iv-cell"><b>AI 搜索</b><small>品牌提及、引用、推荐</small>
+</div>
+</div>
+<figcaption><a href="https://www.semrush.com/blog/measure-seo-ai-visibility-by-topic/" target="_blank" rel="noopener noreferrer">I08</a> · 项目应用示意，不是 Semrush 内部算法或后台截图。</figcaption>
+</figure>
+<div class="cards">
+<div class="tile">
+<h3>Topics Layer</h3>
+<p>2026-11-23：主题级传统搜索与 AI 表现对照。</p>
+</div>
+<div class="tile">
+<h3>AI-influenced Traffic</h3>
+<p>2026-11-18：模型估计的比较指标，不是 GA4 实际访问。</p>
+</div>
+<div class="tile">
+<h3>制造业研究</h3>
+<p>美国制造业、工业领域 2026 年 1–7 月；458 个关键词按搜索量加权。</p>
+</div>
+<div class="tile">
+<h3>品牌竞争</h3>
+<p>分别记录品牌出现、引用来源及实际访问，不把它们混作一个指标。</p>
+</div>
+</div>
+<div class="table-wrap" role="region" aria-label="主题、典型采购需求、页面资产（可横向滚动）" tabindex="0">
+<table>
+<thead>
+<tr><th scope="col">主题</th><th scope="col">典型采购需求</th><th scope="col">页面资产</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>产品知识</td><td>材料、规格、性能</td><td>产品详情、技术规格</td>
+</tr>
+<tr><td>对比选型</td><td>WPC / PVC / ASA</td><td>对比指南</td>
+</tr>
+<tr><td>采购合作</td><td>MOQ、交期、认证</td><td>制造商与经销商页面</td>
+</tr>
+<tr><td>产品问题</td><td>褪色、变形、防滑</td><td>FAQ 与测试</td>
+</tr>
+<tr><td>安装应用</td><td>配件、施工、维护</td><td>安装指南与工程案例</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><a href="https://www.semrush.com/blog/manufacturing-seo-ai-search/" target="_blank" rel="noopener noreferrer">I07 · Semrush：制造业搜索</a> · <a href="https://www.semrush.com/blog/measure-seo-ai-visibility-by-topic/" target="_blank" rel="noopener noreferrer">I08 · Semrush：主题分析</a> · <a href="https://www.semrush.com/blog/ai-influenced-traffic-metric/" target="_blank" rel="noopener noreferrer">I09 · Semrush：AI 影响流量</a>
+</p>
+<figure class="diagram industry-visual" id="iv-manufacturing" aria-labelledby="iv-manufacturing-title">
+<div class="iv-meta">研究设计 · R</div>
+<h3 id="iv-manufacturing-title">制造业研究：三套独立数据</h3>
+<div class="iv-cells ">
+<div class="iv-cell"><b>SERP</b><small>458 个共同关键词 · 摘要覆盖</small>
+</div>
+<div class="iv-cell"><b>Clickstream</b><small>美国制造业站点会话 · 渠道</small>
+</div>
+<div class="iv-cell"><b>AI 答案</b><small>四类环境 · 品牌与引用</small>
+</div>
+</div>
+<figcaption><a href="https://www.semrush.com/blog/manufacturing-seo-ai-search/" target="_blank" rel="noopener noreferrer">I07</a> · 三套独立样本，不连接成同一用户漏斗。</figcaption>
+</figure>
+<h3>制造业研究：三套数据不是同一批客户</h3>
+<div class="table-wrap" role="region" aria-label="数据集、范围、用途（可横向滚动）" tabindex="0">
+<table>
+<thead>
+<tr><th scope="col">数据集</th><th scope="col">范围</th><th scope="col">用途</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>关键词与 SERP</td><td>20 个制造业域名筛出的 458 个共同关键词；2026 年 1–7 月</td><td>按搜索量加权观察摘要覆盖</td>
+</tr>
+<tr><td>Clickstream</td><td>美国十类制造业站点会话</td><td>估计渠道访问变化</td>
+</tr>
+<tr><td>AI 提及与引用</td><td>四类 AI 搜索环境，每月分别取前 25 个域名</td><td>观察品牌与引用趋势</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>三个数据集只能从不同角度观察行业变化，不能串联为个人采购漏斗。复合建材试点应独立定义产品范围、目标国家、查询和竞品。</p>
+<h3>主题竞争分析的实际执行</h3>
+<div class="table-wrap" role="region" aria-label="步骤、交付（可横向滚动）" tabindex="0">
+<table>
+<thead>
+<tr><th scope="col">步骤</th><th scope="col">交付</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>固定主题与市场</td><td>例如欧洲批发共挤地板，区分 B2B 与零售意图</td>
+</tr>
+<tr><td>建立关键词和固定问题</td><td>保留搜索量来源、采集时间、语言、平台</td>
+</tr>
+<tr><td>关联目标页面</td><td>检查产品分类、技术资料、供应商页是否覆盖</td>
+</tr>
+<tr><td>记录品牌及引用</td><td>区分提及、推荐、官网链接与第三方来源</td>
+</tr>
+<tr><td>评估内容缺口</td><td>优先真实采购需求，不追逐估算流量</td>
+</tr>
+<tr><td>复测</td><td>用相同配置重复观测，报告缺失与波动</td>
+</tr>
+</tbody>
+</table>
+</div>
+<aside class="note">第三方主题覆盖、AI Visibility 与 AI-influenced Traffic 属于工具定义；记录工具版本与市场，避免跨工具直接比较或把估算作为实际询盘。</aside>
+<h3>制造业样本中的覆盖变化</h3>
+<p>R · 在 I07 的 458 个关键词样本中，按搜索量加权计算的 AI 摘要覆盖从 2026 年 1 月的 38% 增至 7 月的 57%（19 个百分点）。这不是关键词数量比例，也不是某个网站的访问下降幅度。复合建材市场须重新测量。</p>
+<p class="small"><a href="https://www.semrush.com/blog/manufacturing-seo-ai-search/" target="_blank" rel="noopener noreferrer">I07 · 原始研究</a>
+</p>
+<h3>曝光、提及、引用与访问为何需要分别测量？</h3>
+<figure class="diagram industry-visual" id="iv-manufacturing-results" aria-labelledby="iv-manufacturing-results-title">
+<div class="iv-meta">公开研究 · R</div>
+<h3 id="iv-manufacturing-results-title">制造业 AI 搜索：四种不同口径</h3>
+<div class="iv-metrics">
+<div><strong>57%</strong><small>2026 年 7 月，搜索量加权摘要覆盖</small>
+</div>
+<div><strong>0.48%</strong><small>样本网站会话来自 AI 搜索工具或助手</small>
+</div>
+<div><strong>近 80%</strong><small>直接访问与自然搜索合计会话占比</small>
+</div>
+<div><strong>2 / 15</strong><small>提及榜与引用榜各前 15 个域名中的共有域名</small>
+</div>
+</div>
+<figcaption><a href="https://www.semrush.com/blog/manufacturing-seo-ai-search/" target="_blank" rel="noopener noreferrer">I07</a> · 2026-09-08 发布；不同分母和独立数据集，不得相加或推导转化率。</figcaption>
+</figure>
+<p>对制造企业而言，优先维护实际采购页面和传统搜索基础，同时小规模观测 AI 提及、引用与引荐访问。低直接引荐占比不等于 AI 没有影响；引用量也不能直接预测访问量或询盘。</p>
+</section>
+<section class="chapter" id="industry-google">
+<div class="eyebrow">第 15 章 / 18</div>
+<h2>Google：官方规范与数据能力</h2>
+<p class="lead">从官方产品事实出发，明确 Google 搜索与独立 AI 平台之间的边界。</p>
+<div class="table-wrap" role="region" aria-label="日期、更新、适用边界（可横向滚动）" tabindex="0">
+<table>
+<thead>
+<tr><th scope="col">日期</th><th scope="col">更新</th><th scope="col">适用边界</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>2026-12-01</td><td>生成式 AI 报告扩展</td><td>Google 搜索相关功能；主题份额不是全网 AI 曝光。</td>
+</tr>
+<tr><td>2026-12-09</td><td>Search Analytics API 新 scope</td><td>支持点击、曝光、CTR；无具体查询和平均排名。</td>
+</tr>
+<tr><td>2026-12-01</td><td>独特经验与多模态内容</td><td>不是单独的排名保证。</td>
+</tr>
+<tr><td>2026-05</td><td>FAQ 富媒体展示停止</td><td>FAQ 内容仍可以帮助用户。</td>
+</tr>
+</tbody>
+</table>
+</div>
+<figure class="diagram industry-visual" id="iv-gsc" aria-labelledby="iv-gsc-title">
+<div class="iv-meta">概念图 · H / D</div>
+<h3 id="iv-gsc-title">轻量级 SEO 数据中心</h3>
+<div class="iv-cells ">
+<div class="iv-cell"><b>GSC API</b><small>搜索点击、曝光与 scope</small>
+</div>
+<div class="iv-cell"><b>GA4</b><small>访问与转化</small>
+</div>
+<div class="iv-cell"><b>询盘系统</b><small>去重与分类</small>
+</div>
+</div>
+<div class="iv-down" aria-hidden="true">↓</div>
+<div class="iv-cells iv-flow">
+<div class="iv-cell"><b>只读采集</b><small>授权、重试、异常</small>
+</div>
+<span class="iv-arrow" aria-hidden="true">→</span>
+<div class="iv-cell"><b>统一记录</b><small>来源、站点、日期、维度</small>
+</div>
+<span class="iv-arrow" aria-hidden="true">→</span>
+<div class="iv-cell"><b>分析复盘</b><small>指标校验、人工审核</small>
+</div>
+</div>
+<figcaption><a href="https://developers.google.com/search/blog/2026/12/search-generative-ai-insights" target="_blank" rel="noopener noreferrer">I10</a>–<a href="https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms" target="_blank" rel="noopener noreferrer">I11</a> · 尚未进行真实授权调用；不重复累计重叠指标。</figcaption>
+</figure>
+<p><a href="https://developers.google.com/search/blog/2026/12/search-generative-ai-insights" target="_blank" rel="noopener noreferrer">I10 · Google：生成式 AI 报告</a> · <a href="https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms" target="_blank" rel="noopener noreferrer">I11 · Google：Search Console API</a> · <a href="https://developers.google.com/search/blog/2026/12/the-ai-search-conversation" target="_blank" rel="noopener noreferrer">I12 · Google：AI 搜索内容指南</a> · <a href="https://developers.google.com/search/updates" target="_blank" rel="noopener noreferrer">I15 · Google：文档更新</a>
+</p>
+<aside class="note">F / H：API 公告已核对；实际授权、返回字段、空结果和采集流程尚未进行项目实测。</aside>
+<h3>GSC API 最小验证请求</h3>
+<p>F · 2026-12-09 官方公告支持 Web 文本、多模态及 Discover 生成式 AI 数据。最早历史日期为 2026-05-18。下例为请求示意，不是本项目实测结果。</p><pre><code>{
+  "startDate": "2026-11-01",
+  "endDate": "2026-11-30",
+  "type": "web",
+  "scope": "generativeAi",
+  "dimensions": [
+    "page"
+  ],
+  "rowLimit": 10
+}</code></pre><div class="table-wrap" role="region" aria-label="情况、处理（可横向滚动）" tabindex="0">
+<table>
+<thead>
+<tr><th scope="col">情况</th><th scope="col">处理</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>成功且有 rows</td><td>保留原始响应、站点、范围、日期及聚合类型</td>
+</tr>
+<tr><td>无 rows</td><td>记录空响应；不虚构页面级零值</td>
+</tr>
+<tr><td>401 / 403</td><td>检查授权及资源权限</td>
+</tr>
+<tr><td>429 / 5xx</td><td>有界重试，保存失败状态</td>
+</tr>
+<tr><td>汇总 CTR</td><td>总点击 / 总曝光，不平均页面 CTR</td>
+</tr>
+<tr><td>传统与 AI 汇总</td><td>先确认范围重叠，不直接相加</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>平台资源可用 Sites API 返回的 sc-creator-profile: 标识查询。Google 的主题曝光份额衡量特定问题组的生成式响应中包含该资源链接的比例，不代表全网品牌提及率。技术实现建议先做单站只读验证，再考虑跨站调度。</p>
+<h3>官方指导与工具厂商研究如何结合？</h3>
+<p>Google 官方文档优先用于确认其产品规则和数据语义；工具厂商研究用于提出可验证的机会与假设。多模态素材应服务真实产品识别、选型和安装需求，保留描述性文字、可抓取资源与适当授权。不要把图片数量或结构化数据当作 AI 推荐保证。</p>
+<h3>教学案例：曝光增加而点击减少，应如何诊断？</h3>
+<figure class="diagram industry-visual" id="iv-diagnostic" aria-labelledby="iv-diagnostic-title">
+<div class="iv-meta">教学模拟 · D</div>
+<h3 id="iv-diagnostic-title">不同业务指标可能呈现不同方向</h3>
+<div class="iv-metrics">
+<div><strong>+30%</strong><small>曝光：100,000 → 130,000</small>
+</div>
+<div><strong>−20%</strong><small>点击：5,000 → 4,000</small>
+</div>
+<div><strong>3.08%</strong><small>CTR：由 5.00% 下降</small>
+</div>
+<div><strong>+12.5%</strong><small>有效询盘：40 → 45</small>
+</div>
+</div>
+<figcaption>完全虚构的教学数据。两期假设等长且统计范围相同；有效询盘变化不证明搜索渠道或某次优化的因果效果。</figcaption>
+</figure>
+<div class="table-wrap" role="region" aria-label="诊断步骤、检查重点（可横向滚动）" tabindex="0">
+<table>
+<thead>
+<tr><th scope="col">诊断步骤</th><th scope="col">检查重点</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>先核对数据</td><td>站点、日期、国家、设备、scope 和统计口径是否一致</td>
+</tr>
+<tr><td>再拆分查询和页面</td><td>区分需求、排名、SERP 特征、品牌词与非品牌词</td>
+</tr>
+<tr><td>最后核对业务记录</td><td>按统一定义去重询盘，观察渠道、客户质量及同期变化</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>仅凭汇总数据不能确认点击减少由 AI 摘要造成，也不能将有效询盘增加归因于单次 SEO 优化。先排查可观测差异，再提出待验证假设。</p>
+</section>
+<section class="chapter" id="industry-behavior">
+<div class="eyebrow">第 16 章 / 18</div>
+<h2>用户行为：零点击、多平台与归因</h2>
+<p class="lead">用户发现品牌、访问网站、提交询盘是不同事件。</p>
+<figure class="diagram industry-visual" id="iv-journey" aria-labelledby="iv-journey-title">
+<div class="iv-meta">概念图 · H / D</div>
+<h3 id="iv-journey-title">从品牌发现到采购询盘</h3>
+<div class="iv-focus">AI / 搜索 / 行业媒体：发现品牌</div>
+<div class="iv-down" aria-hidden="true">↓</div>
+<div class="iv-cells ">
+<div class="iv-cell"><b>直接访问</b><small>点击可见引用或搜索结果</small>
+</div>
+<div class="iv-cell"><b>间接访问</b><small>再次搜索品牌或直接进入官网</small>
+</div>
+</div>
+<div class="iv-down" aria-hidden="true">↓</div>
+<div class="iv-cells iv-flow">
+<div class="iv-cell"><b>产品验证</b><small>规格、案例、技术资料</small>
+</div>
+<span class="iv-arrow" aria-hidden="true">→</span>
+<div class="iv-cell"><b>采购决策</b><small>联系供应商、提交询盘</small>
+</div>
+</div>
+<figcaption>假设性用户旅程；最终渠道不证明首次发现来源。</figcaption>
+</figure>
+<figure class="diagram industry-visual" id="iv-zero" aria-labelledby="iv-zero-title">
+<div class="iv-meta">公开研究 · R</div>
+<h3 id="iv-zero-title">搜索行为的两个独立观测指标</h3>
+<div class="iv-metrics">
+<div><strong>约 80%</strong><small>传统搜索 · 41 站桌面样本</small>
+</div>
+<div><strong>约 65%</strong><small>未外链点击 · 美国搜索</small>
+</div>
+</div>
+<div class="iv-chart">
+<div class="iv-row"><span>传统搜索</span>
+<div class="iv-track" aria-hidden="true">
+<div class="iv-fill " style="--iv-width:80%">
+</div>
+</div><b>约 80%</b>
+</div>
+<div class="iv-row"><span>未外链点击</span>
+<div class="iv-track" aria-hidden="true">
+<div class="iv-fill iv-teal" style="--iv-width:65%">
+</div>
+</div><b>约 65%</b>
+</div>
+</div>
+<figcaption><a href="https://sparktoro.com/blog/new-research-search-happens-everywhere-an-analysis-of-41-websites-with-significant-search-activity/" target="_blank" rel="noopener noreferrer">I13</a> 与 <a href="https://searchengineland.com/us-searches-end-without-click-2026-report-504258" target="_blank" rel="noopener noreferrer">I14</a> · 不同样本及分母，不是互补份额。<a href="https://searchengineland.com/us-searches-end-without-click-2026-report-504258" target="_blank" rel="noopener noreferrer">I14</a> 为二手报道，原始方法待核。</figcaption>
+</figure>
+<div class="table-wrap" role="region" aria-label="数据、观测范围、限制（可横向滚动）" tabindex="0">
+<table>
+<thead>
+<tr><th scope="col">数据</th><th scope="col">观测范围</th><th scope="col">限制</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>约 80% 传统搜索</td><td>SparkToro / Datos，41 站桌面样本</td><td>非全球市场份额</td>
+</tr>
+<tr><td>约 65% 未外链点击</td><td>Similarweb，媒体二手报道</td><td>美国搜索；原始方法待核</td>
+</tr>
+<tr><td>63.2% 搜索 / 7.7% 直接 AI</td><td>同一二手报道的 AI 影响访问</td><td>估计口径，不证明单次因果</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><a href="https://sparktoro.com/blog/new-research-search-happens-everywhere-an-analysis-of-41-websites-with-significant-search-activity/" target="_blank" rel="noopener noreferrer">I13 · SparkToro / Datos：多平台搜索</a> · <a href="https://searchengineland.com/us-searches-end-without-click-2026-report-504258" target="_blank" rel="noopener noreferrer">I14 · Search Engine Land：Similarweb 报道</a>
+</p>
+<h3>从渠道归因到可验证的客户路径</h3>
+<div class="table-wrap" role="region" aria-label="事件、可测证据、不能推断（可横向滚动）" tabindex="0">
+<table>
+<thead>
+<tr><th scope="col">事件</th><th scope="col">可测证据</th><th scope="col">不能推断</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>发现品牌</td><td>固定问题重复测试、客户自愿反馈</td><td>全体客户都看过 AI</td>
+</tr>
+<tr><td>访问官网</td><td>GA4 引荐、GSC 点击</td><td>首次发现来源一定是最后访问渠道</td>
+</tr>
+<tr><td>提交询盘</td><td>去重后的询盘记录</td><td>AI 曝光必然带来询盘</td>
+</tr>
+<tr><td>客户质量</td><td>业务人员按统一规则分类</td><td>未知类别等同低质量</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>建议保留首次可观测来源、最后可观测来源和客户自述来源，允许未知；对跨设备或无同意追踪的访问不强行拼接。SparkToro 桌面样本中 Google 单独占 73.7%，传统引擎合计约八成；这不是全球全部搜索行为。Similarweb 相关数据目前仅核实媒体报道，原始面板与归因方法仍待精读。</p>
+</section>
+<section class="chapter" id="industry-method">
+<div class="eyebrow">第 17 章 / 18</div>
+<h2>现代 SEO 方法体系：从技术基础到业务价值</h2>
+<p class="lead">研究框架由项目自行归纳，不是搜索引擎的算法权重表。</p>
+<figure class="diagram industry-visual" id="iv-evolution" aria-labelledby="iv-evolution-title">
+<div class="iv-meta">概念图 · H / D</div>
+<h3 id="iv-evolution-title">SEO 能力的累积演进</h3>
+<div class="iv-cells iv-flow">
+<div class="iv-cell"><b>技术基础</b><small>抓取、索引、页面结构</small>
+</div>
+<span class="iv-arrow" aria-hidden="true">→</span>
+<div class="iv-cell"><b>内容能力</b><small>意图、主题、原创资料</small>
+</div>
+<span class="iv-arrow" aria-hidden="true">→</span>
+<div class="iv-cell"><b>品牌与数据</b><small>第三方信任、转化</small>
+</div>
+<span class="iv-arrow" aria-hidden="true">→</span>
+<div class="iv-cell"><b>AI 搜索扩展</b><small>可见度、引用、智能体</small>
+</div>
+</div>
+<figcaption>项目归纳的能力模型，不是严格历史分期；新能力叠加于旧能力。</figcaption>
+</figure>
+<figure class="diagram industry-visual" id="iv-seo-geo" aria-labelledby="iv-seo-geo-title">
+<div class="iv-meta">概念图 · H / D</div>
+<h3 id="iv-seo-geo-title">传统 SEO 与 GEO：共同基础、不同观测</h3>
+<div class="iv-cells ">
+<div class="iv-cell"><b>传统 SEO</b><small>查询、排名、点击、索引</small>
+</div>
+<div class="iv-cell"><b>GEO 扩展</b><small>问题、品牌提及、引用、推荐</small>
+</div>
+</div>
+<div class="iv-down" aria-hidden="true">↓</div>
+<div class="iv-focus">共同基础：技术可访问性 · 真实需求 · 优质内容 · 可信证据</div>
+<figcaption>两种研究视角并非互斥，不保证任何单项优化效果。</figcaption>
+</figure>
+<figure class="diagram industry-visual" id="iv-stack" aria-labelledby="iv-stack-title">
+<div class="iv-meta">概念图 · H / D</div>
+<h3 id="iv-stack-title">现代 SEO 八层知识架构</h3>
+<div class="iv-stack">
+<div><span>08</span><b>业务价值</b><small>有效询盘与客户质量</small>
+</div>
+<div><span>07</span><b>数据决策</b><small>真实记录与估算分离</small>
+</div>
+<div><span>06</span><b>品牌信任</b><small>第三方评价、行业媒体</small>
+</div>
+<div><span>05</span><b>搜索可见度</b><small>排名、引用、品牌提及</small>
+</div>
+<div><span>04</span><b>内容资产</b><small>原创知识、案例、多模态</small>
+</div>
+<div><span>03</span><b>用户需求</b><small>搜索意图、问题、主题</small>
+</div>
+<div><span>02</span><b>网站架构</b><small>分类、页面类型、内链</small>
+</div>
+<div><span>01</span><b>技术基础</b><small>抓取、索引、性能、安全</small>
+</div>
+</div>
+<figcaption>自上而下为业务目标至技术基础，层级不是算法权重。</figcaption>
+</figure>
+<div class="table-wrap" role="region" aria-label="层级、主要能力、实践产出（可横向滚动）" tabindex="0">
+<table>
+<thead>
+<tr><th scope="col">层级</th><th scope="col">主要能力</th><th scope="col">实践产出</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>01 技术基础</td><td>抓取、索引、性能、安全</td><td>技术审计清单</td>
+</tr>
+<tr><td>02 网站架构</td><td>分类、页面类型、内链</td><td>页面地图</td>
+</tr>
+<tr><td>03 用户需求</td><td>关键词、意图、问题、主题</td><td>主题地图</td>
+</tr>
+<tr><td>04 内容资产</td><td>原创知识、案例、图像视频</td><td>内容优化日志</td>
+</tr>
+<tr><td>05 搜索可见度</td><td>排名、引用、品牌提及</td><td>分平台观察表</td>
+</tr>
+<tr><td>06 品牌信任</td><td>真实评价、行业媒体、链接</td><td>证据与渠道库</td>
+</tr>
+<tr><td>07 数据决策</td><td>实际记录与估算分离</td><td>指标字典</td>
+</tr>
+<tr><td>08 业务价值</td><td>有效询盘、客户质量</td><td>转化复盘</td>
+</tr>
+</tbody>
+</table>
+</div>
+<aside class="note">H / D：以内容质量、技术健康及业务价值为优先；不将关键词密度、文章字数、DR 或 llms.txt 视为保证排名或引用的捷径。</aside>
+<figure class="diagram industry-visual" id="iv-assets" aria-labelledby="iv-assets-title">
+<div class="iv-meta">概念图 · H / D</div>
+<h3 id="iv-assets-title">企业知识转化为内容资产</h3>
+<div class="iv-cells iv-flow">
+<div class="iv-cell"><b>企业原始知识</b><small>研发、检测、生产、安装</small>
+</div>
+<span class="iv-arrow" aria-hidden="true">→</span>
+<div class="iv-cell"><b>整理与核实</b><small>条件、来源与授权</small>
+</div>
+<span class="iv-arrow" aria-hidden="true">→</span>
+<div class="iv-cell"><b>页面与素材</b><small>规格、案例、指南、视频</small>
+</div>
+<span class="iv-arrow" aria-hidden="true">→</span>
+<div class="iv-cell"><b>持续维护</b><small>版本、纠错、复查</small>
+</div>
+</div>
+<figcaption>优先提供可验证信息，不以 AI 生成字数证明质量。</figcaption>
+</figure>
+<h3>内容资产不是单纯增加博客</h3>
+<div class="table-wrap" role="region" aria-label="企业原始资料、页面资产、审核要点（可横向滚动）" tabindex="0">
+<table>
+<thead>
+<tr><th scope="col">企业原始资料</th><th scope="col">页面资产</th><th scope="col">审核要点</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>研发与检测</td><td>材料对比、性能数据</td><td>注明样本、条件、标准与日期</td>
+</tr>
+<tr><td>生产与质检</td><td>工厂能力、质量控制</td><td>实际产能与可披露范围</td>
+</tr>
+<tr><td>安装与售后</td><td>施工指南、常见问题</td><td>区分案例与普遍结论</td>
+</tr>
+<tr><td>客户与工程</td><td>案例、真实评价</td><td>授权及隐私保护</td>
+</tr>
+<tr><td>产品管理</td><td>截面、规格、配件关系</td><td>统一参数和计量单位</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3>技术 SEO 与 AI 可发现性</h3>
+<p>服务端输出主要产品信息，JavaScript 增强交互；检查 HTTP 状态、robots、Canonical、内部链接、渲染和 CDN 拦截。区分用于搜索、训练和用户触发访问的爬虫；不能仅凭 User-Agent 判断身份，也不应无条件放行所有机器人。</p>
+<p><a href="https://ahrefs.com/aeo/technical-aeo" target="_blank" rel="noopener noreferrer">I21 · 技术 AEO 指南</a>。结构化数据依据真实可见内容和官方适用条件配置，不承诺富媒体展示或 AI 引用。</p>
+<h3>指标词典：同名指标不一定同口径</h3>
+<div class="table-wrap" role="region" aria-label="指标、定义与边界（可横向滚动）" tabindex="0">
+<table>
+<thead>
+<tr><th scope="col">指标</th><th scope="col">定义与边界</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>GSC CTR</td><td>点击 / 曝光；聚合时按总量计算</td>
+</tr>
+<tr><td>AI 引用率</td><td>按原实验协议，完整采集有效回答中目标被引用的比例</td>
+</tr>
+<tr><td>品牌提及率</td><td>固定样本中品牌出现的比例；不等于推荐率</td>
+</tr>
+<tr><td>第三方 AI Visibility</td><td>工具专有样本和计算方法；不直接跨平台比较</td>
+</tr>
+<tr><td>AI 引荐访问</td><td>分析工具可识别的来源；不包含所有间接影响</td>
+</tr>
+<tr><td>有效询盘 / A 类询盘</td><td>分别依据企业业务定义；未知状态单列</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="small">完整定义见 <a href="docs/terminology.md">术语表</a> 与 <a href="docs/experiment-protocol.md">实验协议</a>。</p>
+<h3>跨机构证据对照：不同来源如何互补？</h3>
+<div class="table-wrap" role="region" aria-label="方向、Ahrefs、Semrush、Google（可横向滚动）" tabindex="0">
+<table>
+<thead>
+<tr><th scope="col">方向</th><th scope="col">Ahrefs</th><th scope="col">Semrush</th><th scope="col">Google</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>搜索影响</td><td>CTR、引用重合研究</td><td>可见度及渠道估算</td><td>官方搜索表现数据</td>
+</tr>
+<tr><td>内容</td><td>信息增量与内容衰退</td><td>主题和竞争分析</td><td>独特、有用的内容指导</td>
+</tr>
+<tr><td>品牌</td><td>品牌提及相关性</td><td>品牌竞争与引用榜单</td><td>产品适用的官方规范</td>
+</tr>
+<tr><td>技术</td><td>技术审计与研究</td><td>网站健康与审计</td><td>抓取、索引及开发文档</td>
+</tr>
+<tr><td>自动化</td><td>工具数据及 API</td><td>工具数据及工作流</td><td>Search Console API</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Google 文档适用于确认其产品规范；厂商观测用于形成研究假设。机构数量不等于独立证据数量：Semrush 于 2024 年收购 Search Engine Land 所属 Third Door Media，并持有 Datos 多数股权。转载、共同数据集和关联机构不能重复计为独立验证。<a href="https://www.semrush.com/news/339501-search-engine-land-to-expand-educational-offerings-after-being-acquired-by-semrush/" target="_blank" rel="noopener noreferrer">收购公告</a> · <a href="https://www.sec.gov/Archives/edgar/data/1831840/000162828026013259/semr-20251231.htm" target="_blank" rel="noopener noreferrer">2025 年报</a>
+</p>
+</section>
+<section class="chapter" id="industry-action">
+<div class="eyebrow">第 18 章 / 18</div>
+<h2>B2B 实践：研究如何进入运营工作</h2>
+<p class="lead">先做小样本验证，再考虑扩展多站点自动化。</p>
+<figure class="diagram industry-visual" id="iv-loop" aria-labelledby="iv-loop-title">
+<div class="iv-meta">概念图 · H / D</div>
+<h3 id="iv-loop-title">B2B SEO 执行闭环</h3>
+<div class="iv-cells iv-flow">
+<div class="iv-cell"><b>发现机会</b><small>审计、需求、竞品</small>
+</div>
+<span class="iv-arrow" aria-hidden="true">→</span>
+<div class="iv-cell"><b>制定任务</b><small>目标 URL、基线、证据</small>
+</div>
+<span class="iv-arrow" aria-hidden="true">→</span>
+<div class="iv-cell"><b>执行优化</b><small>内容、技术、内部链接</small>
+</div>
+<span class="iv-arrow" aria-hidden="true">→</span>
+<div class="iv-cell"><b>复查效果</b><small>搜索与询盘数据</small>
+</div>
+</div>
+<div class="iv-return">↺ 复盘结果 → 调整下一轮任务</div>
+<figcaption>项目建议；记录无改善结果，不强行归因。</figcaption>
+</figure>
+<figure class="diagram industry-visual" id="iv-agent" aria-labelledby="iv-agent-title">
+<div class="iv-meta">概念图 · H / D</div>
+<h3 id="iv-agent-title">SEO 智能体辅助工作流</h3>
+<div class="iv-cells iv-flow">
+<div class="iv-cell"><b>数据接入</b><small>GSC、GA4、授权资料</small>
+</div>
+<span class="iv-arrow" aria-hidden="true">→</span>
+<div class="iv-cell"><b>规则校验</b><small>字段、来源、异常</small>
+</div>
+<span class="iv-arrow" aria-hidden="true">→</span>
+<div class="iv-cell"><b>AI 辅助分析</b><small>发现问题、提出建议</small>
+</div>
+<span class="iv-arrow" aria-hidden="true">→</span>
+<div class="iv-cell"><b>人工审批</b><small>审核、执行、记录</small>
+</div>
+</div>
+<figcaption>技术储备，尚未部署；禁止自动修改生产网站或发送未经授权的客户数据。</figcaption>
+</figure>
+<div class="table-wrap" role="region" aria-label="优先级、任务、验收（可横向滚动）" tabindex="0">
+<table>
+<thead>
+<tr><th scope="col">优先级</th><th scope="col">任务</th><th scope="col">验收</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>P0</td><td>旧内容审计与意图匹配</td><td>明确优化原因、基线和复查日期</td>
+</tr>
+<tr><td>P0</td><td>产品主题地图与真实资料</td><td>需求—页面—证据关联</td>
+</tr>
+<tr><td>P0</td><td>GSC API 验证</td><td>单站真实授权；保存 scope、日期和空结果</td>
+</tr>
+<tr><td>P1</td><td>固定问题下的品牌与引用研究</td><td>遵循原有实验协议，重复测量</td>
+</tr>
+<tr><td>P1</td><td>第三方品牌渠道及多模态资料</td><td>真实案例、评价、产品图及文档</td>
+</tr>
+<tr><td>P2</td><td>SEO 智能体与数据中心</td><td>可重复、可审计、人工审核</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>进一步阅读：<a href="docs/industry-research-2025-2026.md">行业研究底稿与待核验清单</a> · <a href="docs/references.md#行业研究证据登记">证据登记</a> · <a href="docs/experiment-protocol.md">原有实验协议</a>
+</p>
+<aside class="note">试点未执行；本模块是公开资料研究与实践建议。未核验的具体数字、产品名称和日期不进入事实正文。</aside>
+<h3>试点交付物与最小数据规范</h3>
+<div class="table-wrap" role="region" aria-label="记录、最少字段、验收标准（可横向滚动）" tabindex="0">
+<table>
+<thead>
+<tr><th scope="col">记录</th><th scope="col">最少字段</th><th scope="col">验收标准</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>主题地图</td><td>主题、市场、客户阶段、目标 URL</td><td>可定位业务相关缺口</td>
+</tr>
+<tr><td>旧文优化</td><td>URL、原因、基线、动作、复查日</td><td>可复盘，包含无改善结果</td>
+</tr>
+<tr><td>GSC 验证</td><td>站点、日期、scope、维度、状态</td><td>实际授权和原始响应可追溯</td>
+</tr>
+<tr><td>AI 观测</td><td>run_id、问题、平台、时间、引用状态</td><td>遵循原有 80 次试点协议</td>
+</tr>
+<tr><td>询盘分类</td><td>去重 ID、来源、类别、未知状态</td><td>定义固定；公开版仅脱敏汇总</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>智能体自动化属于后续储备：数据采集 → 规则校验 → AI 辅助诊断 → 人工审批 → 执行与复盘。禁止自动修改生产网站、自动发布未经审核的内容或将客户数据发送到未经授权的服务。</p>
+<h3>学习与维护闭环</h3>
+<p>每轮更新先登记原始来源、发布日期、数据观测区间、方法及分母，再区分事实、研究、假设与定义；修改正文、图表和唯一证据索引后进行静态与浏览器回归。保留历史结论的勘误记录，不覆盖实验原始数据。</p>
+<p><a href="#overview">返回研究起点 ↑</a> · <a href="docs/references.md">完整证据登记</a> · <a href="docs/industry-research-2025-2026.md">研究底稿与待核验清单</a>
+</p>
+<h3>贯穿案例：Composite Decking Supplier（复合地板供应商）</h3>
+<p>H · 假设以欧洲经销商为目标市场，先选一个样板网站和一个采购主题。下表为示范计划，不是已经开展的公司项目或实测结果。</p>
+<div class="table-wrap" role="region" aria-label="阶段、执行内容、可核验产出（可横向滚动）" tabindex="0">
+<table>
+<thead>
+<tr><th scope="col">阶段</th><th scope="col">执行内容</th><th scope="col">可核验产出</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>1. 客户需求</td><td>访谈或整理经销商、进口商、工程商的采购问题</td><td>问题清单、市场和意图标记</td>
+</tr>
+<tr><td>2. 竞争研究</td><td>对照传统关键词、主题、固定 AI 问题</td><td>竞品基线、引用来源和缺口</td>
+</tr>
+<tr><td>3. 页面规划</td><td>供应商、产品分类、规格、案例、采购 FAQ</td><td>主题—页面映射</td>
+</tr>
+<tr><td>4. 原创证据</td><td>审核工厂资料、质检、安装与工程资料</td><td>经授权的证据清单</td>
+</tr>
+<tr><td>5. 技术优化</td><td>检查抓取、索引、Canonical、内链、媒体</td><td>改动日志与复查记录</td>
+</tr>
+<tr><td>6. 多平台观测</td><td>固定条件重复测量；GSC、GA4 分别记录</td><td>观测表、缺失及异常报告</td>
+</tr>
+<tr><td>7. 业务复盘</td><td>去重询盘并按企业确认的标准分类</td><td>有效询盘、客户质量、下一轮假设</td>
+</tr>
+</tbody>
+</table>
+</div>
+<aside class="note">先在原有实验协议下建立基线。若要评价内容干预效果，应预先规定比较窗口、对照组或合理替代方法，并记录同期变化；不能用一次 AI 推荐替代实验结论。</aside>
+</section>
     <footer>
      AI Search &amp; GEO Research · 独立研究 · 非平台官方说明
      <br/>
