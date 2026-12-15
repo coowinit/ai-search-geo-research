@@ -15,6 +15,10 @@
     menu.setAttribute('aria-expanded', String(open));
     overlay.hidden = !open;
     if (open) {
+      // Reveal the current chapter when opening the mobile drawer.
+      const activeLink = toc.querySelector('a.active');
+      const group = activeLink?.closest('.toc-group');
+      if (group) group.open = true;
       toc.setAttribute('role', 'dialog');
       toc.setAttribute('aria-modal', 'true');
       requestAnimationFrame(() => { if (open) close.focus(); });
@@ -43,7 +47,7 @@
     if (!open) return;
     if (event.key === 'Escape') toggle(false);
     if (event.key === 'Tab') {
-      const nodes = [...toc.querySelectorAll('button, a[href]')];
+      const nodes = [...toc.querySelectorAll('button, summary, a[href]')].filter(el => el.getClientRects().length > 0);
       if (event.shiftKey && document.activeElement === nodes[0]) {
         event.preventDefault(); nodes.at(-1).focus();
       } else if (!event.shiftKey && document.activeElement === nodes.at(-1)) {
@@ -72,6 +76,9 @@
       link.classList.toggle('active', on);
       if (on) {
         link.setAttribute('aria-current', 'location');
+        const group = link.closest('.toc-group');
+        // Only open on chapter changes; respect a manual collapse while reading.
+        if (group && previous !== active) group.open = true;
         if (previous !== active && !mobile.matches) {
           const a = link.getBoundingClientRect();
           const b = toc.getBoundingClientRect();
@@ -80,6 +87,9 @@
         }
       } else link.removeAttribute('aria-current');
     }
+    toc.querySelectorAll('.toc-group').forEach(group => {
+      group.classList.toggle('is-current', Boolean(group.querySelector('a.active')));
+    });
     previous = active;
     queued = false;
   }
