@@ -46,10 +46,10 @@
 
 | 主题 | 待核验内容 | 入口 |
 |---|---|---|
-| AI 检索 | 原始 SERP 重合、查询扇出、RAG、引用稳定性 | [Ahrefs 数据研究](https://ahrefs.com/blog/category/data-studies/) |
-| 内容管理 | 内容衰退、常青内容、搜索需求生命周期、AI 内容与排名 | [Ahrefs 博客](https://ahrefs.com/blog/) |
-| 外链与品牌 | 外链相关性、DR 模型、品牌提及类型、数字公关 | [Ahrefs 外链研究](https://ahrefs.com/blog/category/link-building/) |
-| AI 流量 | 增长倍数、落地页类型、转化归因 | [Ahrefs 数据研究](https://ahrefs.com/blog/category/data-studies/) |
+| AI 检索 | RAG 与引用稳定性待精读；原查询 SERP 重合、扇出已纳入正文 | [Ahrefs 数据研究](https://ahrefs.com/blog/category/data-studies/) |
+| 内容管理 | 常青内容、AI 内容与排名待精读；衰退与需求生命周期已纳入正文 | [Ahrefs 博客](https://ahrefs.com/blog/) |
+| 外链与品牌 | DR 模型、品牌提及类型、数字公关待精读；外链相关性已纳入正文 | [Ahrefs 外链研究](https://ahrefs.com/blog/category/link-building/) |
+| AI 流量 | 增长倍数及跨行业归因待精读；自站页面类型已纳入正文 | [Ahrefs 数据研究](https://ahrefs.com/blog/category/data-studies/) |
 | 技术 SEO | AI 爬虫 JS 能力、Site Audit 检查、CDN 与 WAF 访问策略 | [Ahrefs 技术 SEO](https://ahrefs.com/blog/category/technical-seo/) |
 | 工具自动化 | Ask Ahrefs、API/MCP、Semrush 工作流 | [Ahrefs 更新](https://ahrefs.com/blog/new-features/) |
 | Semrush 产品 | AI Visibility Index 样本、流量估算模型、企业内容优化 | [Semrush 博客](https://www.semrush.com/blog/) |
@@ -66,27 +66,12 @@
 
 ## 证据索引
 
-## 行业研究证据登记
-
-2026-12-15：核查下列网页的关键摘要或相关正文；未完成逐篇全文及方法复核。I14 为二手报道。F 表示官方产品事实，R 表示公开研究或研究指导。
-
-- I01 R [Ahrefs：AI 摘要点击率](https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/)：30 万关键词；2025 年 12 月数据；第一自然位 CTR 相对降幅 58%，不能视为全站流量降幅。
-- I02 R [Ahrefs：曝光与点击脱钩](https://ahrefs.com/blog/the-great-decoupling/)：早期研究估计 CTR 相对降幅 34.5%；诊断框架，不证明单站下降原因。
-- I03 R [Ahrefs：品牌可见度](https://ahrefs.com/blog/ai-overview-brand-correlation/)：7.5 万品牌；网页品牌提及与 AI Overview 品牌可见度相关系数 0.664；不证明因果。
-- I04 R [Ahrefs：AI 流量与注册](https://ahrefs.com/blog/ai-search-traffic-conversions-ahrefs/)：Ahrefs 自站案例，访问者占比 0.5%，注册占比 12.1%；不外推制造业。
-- I05 R [Ahrefs：llms.txt](https://ahrefs.com/blog/llmstxt-study/)：13.7 万域名日志研究；标题所述 97% 针对 llms.txt 文件；不等于证明文件永远无效。
-- I06 R [Ahrefs：信息增量](https://ahrefs.com/blog/information-gain/)：内容实践指导；不是已证明的独立排名因子。
-- I07 R [Semrush：制造业搜索](https://www.semrush.com/blog/manufacturing-seo-ai-search/)：2026 年 1–7 月美国样本，458 个关键词；AI 摘要覆盖按搜索量加权，三个数据集分别分析。
-- I08 F [Semrush：主题分析](https://www.semrush.com/blog/measure-seo-ai-visibility-by-topic/)：2026-11-23 产品介绍；同一主题聚合关键词与提示词，覆盖取决于工具数据库。
-- I09 F [Semrush：AI 影响流量](https://www.semrush.com/blog/ai-influenced-traffic-metric/)：2026-11-18 产品介绍；模型估算，适用于横向比较，不是实际访问或因果归因。
-- I10 F [Google：生成式 AI 报告](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)：2026-12-01 官方更新；AI 点击、曝光、CTR、主题份额和关联资源报告，限定 Google。
-- I11 F [Google：Search Console API](https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms)：2026-12-09；scope=generativeAi；历史最早 2026-05-18；无具体查询及平均排名。
-- I12 F [Google：AI 搜索内容指南](https://developers.google.com/search/blog/2026/12/the-ai-search-conversation)：2026-12-01；强调独特经验、多模态及真实渠道参与；不是排名保证。
-- I13 R [SparkToro / Datos：多平台搜索](https://sparktoro.com/blog/new-research-search-happens-everywhere-an-analysis-of-41-websites-with-significant-search-activity/)：41 站点桌面搜索样本，传统搜索约八成；不能视作全球全设备市场份额。
-- I14 R [Search Engine Land：Similarweb 报道](https://searchengineland.com/us-searches-end-without-click-2026-report-504258)：2026-12-14 二手报道；美国搜索约 65% 未外链点击；AI 影响访问中 63.2% 归于搜索、7.7% 直接归于 AI；原始方法待核。
-- I15 F [Google：文档更新](https://developers.google.com/search/updates)：官方更新记录；FAQ 富媒体结果停止展示不等于 FAQ 内容失去价值。
-- I16 R [Ahrefs：AI Overview 优化研究](https://ahrefs.com/blog/how-to-rank-in-ai-overviews/)：分析及实践建议；不能推出某个操作必然获得引用。
+唯一权威登记：[行业研究证据登记 I01–I24](references.md#行业研究证据登记)。避免复制研究数字和来源清单，修改以该文件为准。
 
 ## 第二阶段研究深化
 
 新增 CTR 反事实估算、品牌样本选择、扇出更正、制造业三数据集、GSC 空响应及错误处理、内容生命周期、归因和试点验收标准。详见第 13–18 章及证据 I17–I21。未完成的原始报告审计、其他研究数字与实测仍保留待办。
+
+## 第四阶段编审
+
+补充 I22–I24 及 I07/I19 已核实的研究发现，建立章节互链、完整术语表和单一证据登记。其余待精读条目不作为确定数字发布。此次为编辑与静态检查，不代替全文方法复核、浏览器验收或真实试点。
