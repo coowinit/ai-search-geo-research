@@ -115,7 +115,7 @@ flowchart TD
 - [17 现代 SEO 方法体系：从技术基础到业务价值](index.html#industry-method)
 - [18 B2B 实践：研究如何进入运营工作](index.html#industry-action)
 
-[研究底稿与待核验清单](docs/industry-research-2025-2026.md)；原有 v1.0.0 发布与试点版本路线不变。新增章节尚待验收。
+[研究底稿与待核验清单](docs/industry-research-2025-2026.md)；原有 v1.0.0 发布与试点版本路线不变。新增章节包含 15 幅原创数据与机制图，沿用原有两项交互演示；尚待浏览器及打印验收。
 
 ## 05 · 科学研究与数据规范
 
