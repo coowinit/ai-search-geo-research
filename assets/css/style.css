@@ -999,3 +999,57 @@ nav a {
 @media (min-width:761px) { .hero { padding-top: 52px; padding-bottom: 38px; } }
 @media (max-width:760px) { .menu-open #toc { transition: transform .2s; } .research-case { padding: 16px; } }
 @media print { .table-wrap { break-inside: auto; } tr { break-inside: avoid; } thead { display: table-header-group; } .research-bar, .research-case { print-color-adjust: exact; } .core-diagram .lane { break-inside: auto; } }
+
+/* Industry research: scoped static figures, no new JavaScript dependency. */
+.industry-visual { padding: 22px; margin: 28px 0; background: #f9fbfc; }
+.industry-visual h3 { margin: 4px 0 18px; font-size: 19px; line-height: 1.5; }
+.iv-meta { font-size: 11px; font-weight: 750; letter-spacing: .08em; color: var(--blue); }
+.iv-cells, .iv-metrics { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+.iv-cells:has(> :nth-child(3):last-child), .iv-metrics:has(> :nth-child(3)) { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.iv-cell, .iv-metrics > div { min-width: 0; padding: 14px; border: 1px solid var(--line); border-radius: 7px; background: white; overflow-wrap: anywhere; }
+.iv-cell b, .iv-cell small, .iv-metrics small { display: block; }
+.iv-cell b { font-size: 15px; line-height: 1.5; }
+.iv-cell small, .iv-metrics small { color: var(--muted); font-size: 13px; line-height: 1.6; margin-top: 6px; }
+.iv-focus { padding: 13px; text-align: center; border: 1px solid #a8c1d1; border-radius: 7px; background: #edf4f8; font-size: 15px; font-weight: 650; overflow-wrap: anywhere; }
+.iv-down, .iv-arrow { color: var(--blue); font-size: 20px; text-align: center; font-weight: 600; line-height: 1.5; }
+.iv-down { margin: 6px 0; }
+.iv-cells.iv-flow { display: flex; align-items: stretch; gap: 8px; }
+.iv-flow .iv-cell { flex: 1 1 0; }
+.iv-flow .iv-arrow { align-self: center; flex: 0 0 auto; }
+.iv-chart { display: grid; gap: 10px; margin: 14px 0; }
+.iv-sub { font-size: 14px; font-weight: 650; margin: 16px 0 4px; }
+.iv-row { display: grid; grid-template-columns: minmax(76px,135px) minmax(0,1fr) 68px; gap: 10px; align-items: center; font-size: 13px; }
+.iv-row > b { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.iv-track { height: 18px; border: 1px solid #d9e2e8; border-radius: 4px; background: #e8eff3; overflow: hidden; }
+.iv-fill { height: 100%; width: var(--iv-width); background: var(--blue); }
+.iv-fill.iv-teal { background: var(--teal); }
+.iv-scale { text-align: right; font-size: 11px; color: var(--muted); }
+.iv-metrics { margin: 16px 0 0; }
+.iv-metrics strong { display: block; font-size: clamp(22px,3vw,34px); line-height: 1.25; color: var(--teal); font-variant-numeric: tabular-nums; }
+.iv-decay { display: block; width: min(100%,560px); height: auto; margin: auto; }
+.iv-stack { display: grid; gap: 6px; }
+.iv-stack > div { display: grid; grid-template-columns: 28px minmax(80px,120px) minmax(0,1fr); gap: 10px; align-items: center; padding: 10px 12px; border: 1px solid var(--line); border-left: 4px solid var(--blue); background: white; border-radius: 5px; }
+.iv-stack > div:nth-child(-n+2) { border-left-color: var(--teal); background: #eef6f3; }
+.iv-stack span, .iv-stack small { color: var(--muted); font-size: 13px; }
+.iv-stack b { font-size: 15px; }
+.iv-return { margin-top: 12px; border-top: 1px dashed #a8c1d1; padding-top: 10px; text-align: center; color: var(--teal); font-size: 13px; font-weight: 650; }
+.chapter[id^="industry-"] pre { max-width: 100%; overflow-x: auto; padding: 18px; background: #f0f5f8; border: 1px solid var(--line); border-radius: 7px; font-size: 13px; line-height: 1.65; }
+@media (max-width:1000px) { .iv-flow { flex-direction: column; } .iv-flow .iv-arrow { transform: rotate(90deg); } }
+@media (max-width:760px) {
+ .industry-visual { padding: 14px; margin: 22px 0; }
+ .industry-visual h3 { font-size: 17px; }
+ .iv-cells:has(> :nth-child(3):last-child), .iv-metrics:has(> :nth-child(3)) { grid-template-columns: 1fr; }
+ .iv-cell, .iv-metrics > div { padding: 10px; }
+ .iv-row { grid-template-columns: minmax(70px,88px) minmax(0,1fr) 62px; gap: 6px; font-size: 12px; }
+ .iv-stack > div { grid-template-columns: 24px minmax(0,1fr); gap: 4px 8px; }
+ .iv-stack small { grid-column: 2; }
+}
+@media (max-width:400px) { .iv-cells, .iv-metrics { grid-template-columns: 1fr; } }
+@media print {
+ .industry-visual { break-inside: avoid; print-color-adjust: exact; -webkit-print-color-adjust: exact; padding: 12px; margin: 16px 0; }
+ .iv-flow { flex-direction: row; } .iv-flow .iv-arrow { transform: none; }
+ .iv-cells:has(> :nth-child(3):last-child), .iv-metrics:has(> :nth-child(3)) { grid-template-columns: repeat(3,minmax(0,1fr)); }
+ .iv-cell, .iv-metrics > div { padding: 9px; }
+ .iv-metrics strong { font-size: 24px; }
+ .chapter[id^="industry-"] pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+}
