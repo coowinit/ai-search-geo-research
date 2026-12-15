@@ -86,3 +86,7 @@
 - I14 R [Search Engine Land：Similarweb 报道](https://searchengineland.com/us-searches-end-without-click-2026-report-504258)：2026-12-14 二手报道；美国搜索约 65% 未外链点击；AI 影响访问中 63.2% 归于搜索、7.7% 直接归于 AI；原始方法待核。
 - I15 F [Google：文档更新](https://developers.google.com/search/updates)：官方更新记录；FAQ 富媒体结果停止展示不等于 FAQ 内容失去价值。
 - I16 R [Ahrefs：AI Overview 优化研究](https://ahrefs.com/blog/how-to-rank-in-ai-overviews/)：分析及实践建议；不能推出某个操作必然获得引用。
+
+## 第二阶段研究深化
+
+新增 CTR 反事实估算、品牌样本选择、扇出更正、制造业三数据集、GSC 空响应及错误处理、内容生命周期、归因和试点验收标准。详见第 13–18 章及证据 I17–I21。未完成的原始报告审计、其他研究数字与实测仍保留待办。
