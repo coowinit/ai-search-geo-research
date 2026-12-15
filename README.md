@@ -14,7 +14,7 @@
 
 ## 01 · 项目定位
 
-本项目是一个面向长期研究、学习和企业实践的独立专题知识网站。它不是 GEO 排名技巧合集，也不是 AI 平台内部算法的逆向还原，而是通过可视化机制图、证据登记与控制变量实验，研究生成式 AI 如何获取、筛选和引用信息。
+本项目是一个面向长期研究、学习和企业实践的独立专题知识网站。它不是 GEO 排名技巧合集，也不是 AI 平台内部算法的逆向还原，而是通过可视化机制图、证据登记与控制变量实验，研究生成式 AI 如何获取、筛选和引用信息，并通过行业研究理解现代 SEO 的变化与企业应用。
 
 **18 个研究章节（扩展候选版） · 1 个专题网页 · 2 项交互演示 · 持续研究**
 
@@ -41,6 +41,8 @@
 git clone https://github.com/coowinit/ai-search-geo-research.git
 cd ai-search-geo-research
 ```
+
+如需预览尚未发布的行业研究候选版，克隆后执行 `git switch research/seo-industry-2025-2026`（该分支存在期间）。正式 Release 仍为原有 12 章。
 
 直接使用浏览器打开 `index.html`，无需安装 Node.js、构建工具或数据库。GitHub 文件预览中的 HTML 链接用于定位源码；实际交互请通过浏览器本地打开或部署后访问。
 
@@ -115,7 +117,7 @@ flowchart TD
 - [17 现代 SEO 方法体系：从技术基础到业务价值](index.html#industry-method)
 - [18 B2B 实践：研究如何进入运营工作](index.html#industry-action)
 
-[研究底稿与待核验清单](docs/industry-research-2025-2026.md)；原有 v1.0.0 发布与试点版本路线不变。新增章节包含 15 幅原创数据与机制图，沿用原有两项交互演示；尚待浏览器及打印验收。
+[研究底稿与待核验清单](docs/industry-research-2025-2026.md)；原有 v1.0.0 发布与试点版本路线不变。新增章节包含 15 幅原创数据与机制图、24 项行业证据登记，沿用原有两项交互演示；尚待浏览器及打印验收。
 
 ## 05 · 科学研究与数据规范
 
@@ -162,6 +164,7 @@ flowchart TD
 - [参考资料及核验状态](docs/references.md)
 - [多模型综合评审](reviews/consolidated-review.md)
 - [RC1 验收记录](reviews/rc1-acceptance.md)
+- [行业研究编辑终审](reviews/industry-editorial-review.md)
 
 ## 07 · 项目结构
 
@@ -199,6 +202,8 @@ ai-search-geo-research/
 版本规划以实际证据及研究进度为准。查看 [Release](https://github.com/coowinit/ai-search-geo-research/releases) 和 [CHANGELOG](CHANGELOG.md)。
 
 ## 09 · 发布边界与维护
+
+扩展候选版已完成编辑终审及静态结构检查；浏览器、打印、真实 API 与行业试点尚未验收。证据登记以 `docs/references.md` 为唯一权威索引。
 
 v1.0.0 发布的是研究知识体系及研究方法，不是已经完成的行业实证结论。RC1 已记录 Chromium 多宽度布局及主要交互检查、A4 打印生成；真实部署、Firefox/Safari、实体设备、打印人工逐页检查及部分参考资料全文审计仍需验证。详见 [验收记录](reviews/rc1-acceptance.md)。
 
